@@ -30,6 +30,7 @@ I build local-first AI infrastructure and security labs, and I document every re
 
 | Date | Project | What shipped |
 |---|---|---|
+| **2026-11-22** | **[IcyLoom](https://github.com/MlkBlk-IT/icy-loom) V2.3.0 — semantic cache** | New **L2 semantic cache**: same meaning, different words — local embeddings (LM Studio, Qwen3-Embedding-4B), SQLite storage, pure-stdlib cosine search, CPU-only, off by default. Metering fixes (real schema cost, cache-read now counted), `tool_error` dedup, backoff-aware catalogue refresh, dashboard semantic metrics. [Release](https://github.com/MlkBlk-IT/icy-loom/releases/tag/v2.3.0) · [Changelog](https://github.com/MlkBlk-IT/icy-loom/blob/main/CHANGELOG.md) |
 | **2026-11-06** | **[Osiris](https://github.com/MlkBlk-IT/osiris) v0.1.2** | Release hardening: npm OIDC publication fixed and verified before publish, dashboard refuses non-loopback binds without a token, SQLite migrations versioned (`PRAGMA user_version`) and transactional, CI matrix Windows + Linux × Python 3.12/3.13, wheel tested after a clean install. **146 tests.** [Release](https://github.com/MlkBlk-IT/osiris/releases/tag/v0.1.2) |
 | **2026-11-06** | **[IcyLoom](https://github.com/MlkBlk-IT/icy-loom) V2.2.2 — on PyPI and npm** | Distribution release: wheel and sdist published on **PyPI** (trusted publishing, no stored token) and the CLI on **npm** with provenance. `pip install icyloom` · `npm install -g icyloom`. **248 passed, 3 skipped, 0 failed.** [Release](https://github.com/MlkBlk-IT/icy-loom/releases/tag/v2.2.2) |
 | **2026-11-04** | **[IcyLoom](https://github.com/MlkBlk-IT/icy-loom) V2.2.0** | Fail-closed relay: unknown tools denied by default, real per-server status, schema-drift noise purged, catalogue reaches **102 server entries**, live economy metric re-queried from SQLite every second. [Changelog](https://github.com/MlkBlk-IT/icy-loom/blob/main/CHANGELOG.md) |
@@ -46,7 +47,7 @@ IcyLoom V2 figures: **222 tools indexed across 16 servers** (18 active entries i
 
 <!-- releases:start -->
 - `2026-11-06` **[osiris](https://github.com/MlkBlk-IT/osiris/releases/tag/v0.1.2)** v0.1.2
-- `2026-11-06` **[icy-loom](https://github.com/MlkBlk-IT/icy-loom/releases/tag/v2.2.2)** v2.2.2
+- `2026-11-22` **[icy-loom](https://github.com/MlkBlk-IT/icy-loom/releases/tag/v2.3.0)** v2.3.0
 - `2026-11-03` **[icycache](https://github.com/MlkBlk-IT/icycache/releases/tag/v0.4.0)** v0.4.0
 - `2026-10-26` **[mcp-loom-mcp](https://github.com/MlkBlk-IT/mcp-loom-mcp/releases/tag/v0.1.3)** v0.1.3
 <!-- releases:end -->
