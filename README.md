@@ -27,7 +27,7 @@ I build local-first AI infrastructure and security labs, and I document every re
 >
 > *Compute where it is deterministic, infer where it is ambiguous.*
 >
-> MCP server · CPU-first · **9/9 bench criteria**, **107 tests**, strict `mypy`, **96.1 %** token saving vs a naive fleet, p95 claim latency **0.62 ms**.
+> MCP server · CPU-first · **9/9 bench criteria**, **182 tests**, strict `mypy`, **96.1 %** token saving vs a naive fleet, p95 claim latency **0.62 ms**.
 >
 > **→ [github.com/MlkBlk-IT/kyrx](https://github.com/MlkBlk-IT/kyrx)**
 
@@ -36,7 +36,7 @@ I build local-first AI infrastructure and security labs, and I document every re
 | Date | Project | What shipped |
 |---|---|---|
 | **2026-11-22** | **[IcyLoom](https://github.com/MlkBlk-IT/icy-loom) V2.3.0 — semantic cache** | New **L2 semantic cache**: same meaning, different words — local embeddings (LM Studio, Qwen3-Embedding-4B), SQLite storage, pure-stdlib cosine search, CPU-only, off by default. Metering fixes (real schema cost, cache-read now counted), `tool_error` dedup, backoff-aware catalogue refresh, dashboard semantic metrics. [Release](https://github.com/MlkBlk-IT/icy-loom/releases/tag/v2.3.0) · [Changelog](https://github.com/MlkBlk-IT/icy-loom/blob/main/CHANGELOG.md) |
-| **2026-11-22** | **[KYRX](https://github.com/MlkBlk-IT/kyrx) v0.3.0 — first public release** | Content-addressed coordination plane for LLM agent fleets: agents exchange **handles, not prose**, state is computed by deterministic reducers, and a model is called only on ambiguous steps. 10 MCP tools, stdio + HTTP, fail-closed auth, hash-chained audit trail, WASM sandbox. **96.1 %** token saving vs a naive fleet · **0.62 ms** p95 claim · **107 tests**. MIT. Announced for Friday, shipped two days late. [Repo](https://github.com/MlkBlk-IT/kyrx) · [Release](https://github.com/MlkBlk-IT/kyrx/releases/tag/v0.3.0) |
+| **2026-11-22** | **[KYRX](https://github.com/MlkBlk-IT/kyrx) v0.3.0 — first public release** | Content-addressed coordination plane for LLM agent fleets: agents exchange **handles, not prose**, state is computed by deterministic reducers, and a model is called only on ambiguous steps. 10 MCP tools, stdio + HTTP, fail-closed auth, hash-chained audit trail, WASM sandbox. **96.1 %** token saving vs a naive fleet · **0.62 ms** p95 claim · **182 tests**. MIT. Announced for Friday, shipped two days late. [Repo](https://github.com/MlkBlk-IT/kyrx) · [Release](https://github.com/MlkBlk-IT/kyrx/releases/tag/v0.3.0) |
 | **2026-11-06** | **[Osiris](https://github.com/MlkBlk-IT/osiris) v0.1.2** | Release hardening: npm OIDC publication fixed and verified before publish, dashboard refuses non-loopback binds without a token, SQLite migrations versioned (`PRAGMA user_version`) and transactional, CI matrix Windows + Linux × Python 3.12/3.13, wheel tested after a clean install. **146 tests.** [Release](https://github.com/MlkBlk-IT/osiris/releases/tag/v0.1.2) |
 | **2026-11-06** | **[IcyLoom](https://github.com/MlkBlk-IT/icy-loom) V2.2.2 — on PyPI and npm** | Distribution release: wheel and sdist published on **PyPI** (trusted publishing, no stored token) and the CLI on **npm** with provenance. `pip install icyloom` · `npm install -g icyloom`. **248 passed, 3 skipped, 0 failed.** [Release](https://github.com/MlkBlk-IT/icy-loom/releases/tag/v2.2.2) |
 | **2026-11-04** | **[IcyLoom](https://github.com/MlkBlk-IT/icy-loom) V2.2.0** | Fail-closed relay: unknown tools denied by default, real per-server status, schema-drift noise purged, catalogue reaches **102 server entries**, live economy metric re-queried from SQLite every second. [Changelog](https://github.com/MlkBlk-IT/icy-loom/blob/main/CHANGELOG.md) |
@@ -47,7 +47,7 @@ I build local-first AI infrastructure and security labs, and I document every re
 |:---:|:---:|:---:|:---:|:---:|
 | **222** | **16** | **21** | **251** | **24** |
 
-IcyLoom V2 figures: **222 tools indexed across 16 servers** (18 active entries in `tool_proxy.servers`, 84 dormant in `tool_proxy.catalog`), **21 tools exposed** by the MCP server, **251 tests collected** — 248 passed, 3 skipped, 0 failed (suite re-run locally, exit 0). Since V2.2.2 IcyLoom ships on **PyPI** (`pip install icyloom`) and **npm** (`npm install -g icyloom`, published with provenance) — both channels publish on every release. Osiris: **+71.48 %** net prompt savings at 20 000 tokens, 6 MCP tools — 146 tests. KYRX v0.3.0: **96.1 %** token saving vs a naive fleet on the reference bench, **0.62 ms** p95 claim latency, 107 tests, strict `mypy`.
+IcyLoom V2 figures: **222 tools indexed across 16 servers** (18 active entries in `tool_proxy.servers`, 84 dormant in `tool_proxy.catalog`), **21 tools exposed** by the MCP server, **251 tests collected** — 248 passed, 3 skipped, 0 failed (suite re-run locally, exit 0). Since V2.2.2 IcyLoom ships on **PyPI** (`pip install icyloom`) and **npm** (`npm install -g icyloom`, published with provenance) — both channels publish on every release. Osiris: **+71.48 %** net prompt savings at 20 000 tokens, 6 MCP tools — 146 tests. KYRX v0.3.0: **96.1 %** token saving vs a naive fleet on the reference bench, **0.62 ms** p95 claim latency, 182 tests, strict `mypy`.
 
 ## Latest releases
 
