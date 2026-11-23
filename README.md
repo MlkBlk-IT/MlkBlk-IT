@@ -52,9 +52,8 @@ IcyLoom V2 figures: **222 tools indexed across 16 servers** (18 active entries i
 ## Latest releases
 
 <!-- releases:start -->
-- `2026-11-22` **[kyrx](https://github.com/MlkBlk-IT/kyrx/releases/tag/v0.3.0)** v0.3.0
-- `2026-11-06` **[osiris](https://github.com/MlkBlk-IT/osiris/releases/tag/v0.1.2)** v0.1.2
 - `2026-11-22` **[icy-loom](https://github.com/MlkBlk-IT/icy-loom/releases/tag/v2.3.0)** v2.3.0
+- `2026-11-06` **[osiris](https://github.com/MlkBlk-IT/osiris/releases/tag/v0.1.2)** v0.1.2
 - `2026-11-03` **[icycache](https://github.com/MlkBlk-IT/icycache/releases/tag/v0.4.0)** v0.4.0
 - `2026-10-26` **[mcp-loom-mcp](https://github.com/MlkBlk-IT/mcp-loom-mcp/releases/tag/v0.1.3)** v0.1.3
 <!-- releases:end -->
