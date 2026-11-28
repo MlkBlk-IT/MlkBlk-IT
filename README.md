@@ -83,6 +83,13 @@ thresholds, loop credit, token calibration, honest `unverified` integrity.
 
 ## What's new
 
+> ### 🚀 KYRX v0.4.0 — a visible coordination mode, a local dashboard and a system tray
+> *Compute where it is deterministic, infer where it is ambiguous.*
+> MCP server · CPU-first · **9/9 bench criteria** · **205 tests** · strict `mypy` (0 error)
+> The `kyrx://economy` resource exposes the mode (`solo`/`fleet`) · `kyrx dashboard` · `kyrx tray`
+> **96.1%** token saving vs a naive fleet · p95 claim latency **0.62 ms** · MIT
+> **→ [github.com/MlkBlk-IT/kyrx](https://github.com/MlkBlk-IT/kyrx)** · [Release v0.4.0](https://github.com/MlkBlk-IT/kyrx/releases/tag/v0.4.0)
+
 > ### 🚀 KYRX v0.3.0 — content-addressed coordination for agent fleets
 > *Compute where it is deterministic, infer where it is ambiguous.*
 > MCP server · CPU-first · **9/9 bench criteria** · **182 tests** · strict `mypy`
@@ -92,6 +99,7 @@ thresholds, loop credit, token calibration, honest `unverified` integrity.
 | Date | Project | What shipped |
 |---|---|---|
 | **2026-11-22** | **[KYRX](https://github.com/MlkBlk-IT/kyrx) v0.3.0** | First public release — handles not prose, deterministic reducers, fail-closed auth, hash-chained audit, WASM sandbox. **96.1%** token saving · **0.62 ms** p95 · **182 tests**. MIT. [Release](https://github.com/MlkBlk-IT/kyrx/releases/tag/v0.3.0) |
+| **2026-11-28** | **[KYRX](https://github.com/MlkBlk-IT/kyrx) v0.4.0** | The plane exposes its coordination mode (`solo`/`fleet`) to clients via `kyrx://economy`; local web dashboard (`kyrx dashboard`) and system tray (`kyrx tray`, extra `tray`); `mypy --strict` 0 error. **205 tests** · **96.1%** token saving. MIT. [Release](https://github.com/MlkBlk-IT/kyrx/releases/tag/v0.4.0) |
 | **2026-11-22** | **[IcyLoom](https://github.com/MlkBlk-IT/icy-loom) V2.3.0 — semantic cache** | New **L2 semantic cache**: same meaning, different words — local embeddings, SQLite storage, pure-stdlib cosine, CPU-only, off by default. Metering fixes, `tool_error` dedup, dashboard semantic metrics. [Release](https://github.com/MlkBlk-IT/icy-loom/releases/tag/v2.3.0) |
 | **2026-11-06** | **[Osiris](https://github.com/MlkBlk-IT/osiris) v0.1.2** | Release hardening: npm OIDC publication verified, dashboard refuses non-loopback binds without a token, versioned transactional SQLite migrations, CI matrix Windows + Linux × Python 3.12/3.13. **146 tests.** [Release](https://github.com/MlkBlk-IT/osiris/releases/tag/v0.1.2) |
 | **2026-11-06** | **[IcyLoom](https://github.com/MlkBlk-IT/icy-loom) V2.2.2 — PyPI + npm** | wheel + sdist on **PyPI** (trusted publishing, no stored token), CLI on **npm** with provenance. `pip install icyloom` · `npm install -g icyloom`. **248 passed, 3 skipped, 0 failed.** [Release](https://github.com/MlkBlk-IT/icy-loom/releases/tag/v2.2.2) |
