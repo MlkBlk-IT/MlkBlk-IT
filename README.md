@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v3.jpg" width="100%" alt="MLKBLK — AI infrastructure & agent-platform builder" />
+<img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v4.svg" width="100%" alt="MLKBLK — AI infrastructure & agent-platform builder" />
 
 <br/>
 
@@ -12,7 +12,7 @@ and I document every result honestly: what is verified, what is experimental, wh
 
 <br/>
 
-<a href="https://github.com/MlkBlk-IT?tab=followers"><img src="https://img.shields.io/badge/followers-45-4285f4?style=flat-square&labelColor=0b1f4d" alt="followers" /></a> <a href="https://github.com/MlkBlk-IT?tab=repositories"><img src="https://img.shields.io/badge/public%20repos-14-2ea44f?style=flat-square&labelColor=0b1f4d" alt="14 public repos" /></a> <a href="https://github.com/MlkBlk-IT/icy-loom"><img src="https://img.shields.io/badge/MCP%20tools%20indexed-222-34a853?style=flat-square&labelColor=0b1f4d" alt="222 tools indexed" /></a> <a href="https://github.com/MlkBlk-IT/icy-loom"><img src="https://img.shields.io/badge/tests-251-4285f4?style=flat-square&labelColor=0b1f4d" alt="251 tests" /></a> <a href="https://github.com/MlkBlk-IT/kyrx"><img src="https://img.shields.io/badge/KYRX%20token%20saving-96.1%25-ea4335?style=flat-square&labelColor=0b1f4d" alt="96.1% token saving" /></a>
+<a href="https://github.com/MlkBlk-IT?tab=followers"><img src="https://img.shields.io/badge/followers-51-4285f4?style=flat-square&labelColor=0b1f4d" alt="followers" /></a> <a href="https://github.com/MlkBlk-IT?tab=repositories"><img src="https://img.shields.io/badge/public%20repos-14-2ea44f?style=flat-square&labelColor=0b1f4d" alt="14 public repos" /></a> <a href="https://github.com/MlkBlk-IT/icy-loom"><img src="https://img.shields.io/badge/MCP%20tools%20indexed-222-34a853?style=flat-square&labelColor=0b1f4d" alt="222 tools indexed" /></a> <a href="https://github.com/MlkBlk-IT/icy-loom"><img src="https://img.shields.io/badge/tests-251-4285f4?style=flat-square&labelColor=0b1f4d" alt="251 tests" /></a> <a href="https://github.com/MlkBlk-IT/kyrx"><img src="https://img.shields.io/badge/KYRX%20token%20saving-96.1%25-ea4335?style=flat-square&labelColor=0b1f4d" alt="96.1% token saving" /></a>
 
 <br/>
 <img src="https://komarev.com/ghpvc/?username=MlkBlk-IT&style=flat-square&color=4285f4&label=Visitor+count&labelColor=0b1f4d" alt="Visitor count" />
@@ -63,6 +63,23 @@ Standard MCP server that makes agents cheaper and more reliable: reference pruni
 thresholds, loop credit, token calibration, honest `unverified` integrity.
 **+71.48% net prompt savings @ 20k tokens · 6 MCP tools · 146 tests · PyPI + npm**
 → [github.com/MlkBlk-IT/osiris](https://github.com/MlkBlk-IT/osiris)
+
+## Repository index
+
+| Category | Repository | Scope |
+|---|---|---|
+| **MCP** | [icy-loom](https://github.com/MlkBlk-IT/icy-loom) | Governed MCP tool gateway — one server, one SQLite file, fail-closed relay. PyPI + npm. |
+| **MCP** | [osiris](https://github.com/MlkBlk-IT/osiris) | Cache-aware context engine & state governor for AI agents. PyPI + npm. |
+| **MCP** | [kyrx](https://github.com/MlkBlk-IT/kyrx) | Content-addressed coordination plane for LLM agent fleets. |
+| **MCP** | [mcp-loom-mcp](https://github.com/MlkBlk-IT/mcp-loom-mcp) | Portable MCP context server (SQLite + FTS5, 17 tools). Early, v0.1.x. |
+| **MCP** | [Mcp-QadGraph](https://github.com/MlkBlk-IT/Mcp-QadGraph) | Qdrant control plane — 3D similarity dashboard + read-only MCP server. |
+| **Framework** | [icycache](https://github.com/MlkBlk-IT/icycache) | Universal LLM gateway with local cache, semantic anchors and multi-provider routing. |
+| **App** | [smart-ram-booster](https://github.com/MlkBlk-IT/smart-ram-booster) | Windows 11 RAM optimizer — native C# engine + React Fluent UI. |
+| **Lab** | [Lab-SRV1](https://github.com/MlkBlk-IT/Lab-SRV1) | Cybersecurity lab — Active Directory, firewall hardening, vulnerable target VM. |
+| **Lab** | [Redmi-Note-10-HomeLab](https://github.com/MlkBlk-IT/Redmi-Note-10-HomeLab) | Android phone turned Linux server — kernel, netns, eBPF, zram. |
+| **Lab** | [LoFT](https://github.com/MlkBlk-IT/LoFT) | CPU-only LoRA fine-tuning lab on Qwen3 / LFM3, reproducible benchmarks. |
+| **Lab** | [OpenClaw](https://github.com/MlkBlk-IT/OpenClaw) | Hybrid local + cloud AI architecture methodology lab. |
+| **Documentation** | [hermes-environment](https://github.com/MlkBlk-IT/hermes-environment) | Technical documentation of a CPU-only Hermes agent installation, verified from live config. |
 
 ## What's new
 
