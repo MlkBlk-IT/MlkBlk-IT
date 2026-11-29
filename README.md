@@ -55,7 +55,7 @@ approvals, drift detection, schema-injection defense, live economy metric.
 Agents exchange **handles, not prose**: artifacts named by `blake3(content)`, state computed
 by deterministic reducers, the model called only on ambiguous steps.
 Fail-closed auth, hash-chained audit trail, WASM sandbox.
-**96.1% token saving vs a naive fleet · 0.62 ms p95 claim latency · 182 tests · strict mypy · reproducible `kyrx bench`**
+**96.1% token saving vs a naive fleet · 0.62 ms p95 claim latency · 205 tests · strict mypy · reproducible `kyrx bench`**
 → [github.com/MlkBlk-IT/kyrx](https://github.com/MlkBlk-IT/kyrx)
 
 ### 3. Osiris — cache-aware context engine & state governor
@@ -81,7 +81,7 @@ thresholds, loop credit, token calibration, honest `unverified` integrity.
 | **Lab** | [OpenClaw](https://github.com/MlkBlk-IT/OpenClaw) | Hybrid local + cloud AI architecture methodology lab. |
 | **Documentation** | [hermes-environment](https://github.com/MlkBlk-IT/hermes-environment) | Technical documentation of a CPU-only Hermes agent installation, verified from live config. |
 
-## What's new
+## What's new — updated 2026-11-28
 
 > ### 🚀 KYRX v0.4.0 — a visible coordination mode, a local dashboard and a system tray
 > *Compute where it is deterministic, infer where it is ambiguous.*
@@ -104,6 +104,7 @@ thresholds, loop credit, token calibration, honest `unverified` integrity.
 | **2026-11-22** | **[IcyLoom](https://github.com/MlkBlk-IT/icy-loom) V2.3.0 — semantic cache** | New **L2 semantic cache**: same meaning, different words — local embeddings, SQLite storage, pure-stdlib cosine, CPU-only, off by default. Metering fixes, `tool_error` dedup, dashboard semantic metrics. [Release](https://github.com/MlkBlk-IT/icy-loom/releases/tag/v2.3.0) |
 | **2026-11-06** | **[Osiris](https://github.com/MlkBlk-IT/osiris) v0.1.2** | Release hardening: npm OIDC publication verified, dashboard refuses non-loopback binds without a token, versioned transactional SQLite migrations, CI matrix Windows + Linux × Python 3.12/3.13. **146 tests.** [Release](https://github.com/MlkBlk-IT/osiris/releases/tag/v0.1.2) |
 | **2026-11-06** | **[IcyLoom](https://github.com/MlkBlk-IT/icy-loom) V2.2.2 — PyPI + npm** | wheel + sdist on **PyPI** (trusted publishing, no stored token), CLI on **npm** with provenance. `pip install icyloom` · `npm install -g icyloom`. **248 passed, 3 skipped, 0 failed.** [Release](https://github.com/MlkBlk-IT/icy-loom/releases/tag/v2.2.2) |
+| **2026-11-03** | **[IcyCache](https://github.com/MlkBlk-IT/icycache) v0.4.0** | Universal LLM gateway with a local cache — multilingual anchor engine covering **24 languages**, prompt normalization and multi-provider routing. [Release](https://github.com/MlkBlk-IT/icycache/releases/tag/v0.4.0) |
 
 ## By the numbers
 
@@ -114,7 +115,9 @@ thresholds, loop credit, token calibration, honest `unverified` integrity.
 IcyLoom V2: **222 tools indexed across 16 servers**, **21 tools exposed**, **251 tests collected**
 (248 passed, 3 skipped, 0 failed — suite re-run locally, exit 0). Published on **PyPI** + **npm**.
 Osiris: **+71.48%** net prompt savings at 20k tokens, 6 MCP tools, 146 tests.
-KYRX: **96.1%** token saving vs a naive fleet, **0.62 ms** p95 claim latency, 182 tests.
+KYRX: **96.1%** token saving vs a naive fleet, **0.62 ms** p95 claim latency, 205 tests (v0.4.0).
+
+<sub>Profile counters checked on 2026-11-28 against the GitHub API: 51 followers · 14 public repositories.</sub>
 
 ## Skills
 
