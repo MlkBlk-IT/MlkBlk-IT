@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v4.svg" width="100%" alt="MLKBLK — AI infrastructure & agent-platform builder" />
+<img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v5.svg" width="100%" alt="MLKBLK — AI infrastructure & agent-platform builder" />
 
 <br/>
 
@@ -99,6 +99,7 @@ thresholds, loop credit, token calibration, honest `unverified` integrity.
 | Date | Project | What shipped |
 |---|---|---|
 | **2026-11-28** | **[KYRX](https://github.com/MlkBlk-IT/kyrx) v0.4.0** | The plane exposes its coordination mode (`solo`/`fleet`) to clients via `kyrx://economy`; local web dashboard (`kyrx dashboard`) and system tray (`kyrx tray`, extra `tray`); `mypy --strict` 0 error. **205 tests** · **96.1%** token saving. MIT. [Release](https://github.com/MlkBlk-IT/kyrx/releases/tag/v0.4.0) |
+| **2026-11-28** | **Portfolio — security & privacy pass** | Full-history secret scan on every public repo (gitleaks 8.30.1, **0 findings**), git author identity moved to GitHub noreply, local network details redacted, GitHub secret scanning + push protection enabled, unified MLKBLK banner v5 across all repository READMEs. |
 | **2026-11-22** | **[KYRX](https://github.com/MlkBlk-IT/kyrx) v0.3.0** | First public release — handles not prose, deterministic reducers, fail-closed auth, hash-chained audit, WASM sandbox. **96.1%** token saving · **0.62 ms** p95 · **182 tests**. MIT. [Release](https://github.com/MlkBlk-IT/kyrx/releases/tag/v0.3.0) |
 | **2026-11-22** | **[IcyLoom](https://github.com/MlkBlk-IT/icy-loom) V2.3.0 — semantic cache** | New **L2 semantic cache**: same meaning, different words — local embeddings, SQLite storage, pure-stdlib cosine, CPU-only, off by default. Metering fixes, `tool_error` dedup, dashboard semantic metrics. [Release](https://github.com/MlkBlk-IT/icy-loom/releases/tag/v2.3.0) |
 | **2026-11-06** | **[Osiris](https://github.com/MlkBlk-IT/osiris) v0.1.2** | Release hardening: npm OIDC publication verified, dashboard refuses non-loopback binds without a token, versioned transactional SQLite migrations, CI matrix Windows + Linux × Python 3.12/3.13. **146 tests.** [Release](https://github.com/MlkBlk-IT/osiris/releases/tag/v0.1.2) |
