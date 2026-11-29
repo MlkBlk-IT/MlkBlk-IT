@@ -14,6 +14,16 @@ Every number measured, every limit documented.
 
 ---
 
+## 👋 Who I am
+
+I'm **Malik Belkacemi**, an IT student at **EMICA** in Montréal, self-taught in AI infrastructure and systems security. I build the **plumbing AI agents run on** — MCP gateways, context engines, caches, routing — on one CPU-only laptop (32 GB RAM, no GPU) with 100% free-tier APIs.
+
+**What I do — vibe coding.** I build with AI coding agents: I design the system, direct the agents, and then **verify what they produce** — tests, benchmarks, secret scans, documented results. I show what is verified, what is experimental, and what is still unknown.
+
+**What I'm looking for.** An **internship or apprenticeship** (dev / infra / security) where I can build and ship real AI infrastructure, and keep learning fast.
+
+**Interests:** MCP ecosystem · context engineering · agent governance & AI safety · local-first compute · cost-aware routing · detection engineering · homelab infrastructure.
+
 ## 🗺️ Project map
 
 <p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/projects-map-v1.svg" width="100%" alt="Map of the 12 MLKBLK-IT repositories grouped by MCP, Framework and App, Labs and Docs" /></p>
