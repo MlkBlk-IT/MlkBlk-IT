@@ -53,6 +53,7 @@ I'm **Malik Belkacemi**, an IT student at **EMICA** in Montréal, self-taught in
 
 ## 🆕 Latest
 
+- **2026-11-29** · **CI green across the board** — Osiris CI was red on `ruff`; fixed **38 lint errors → 0** (`E501` line-wrapping across `tray.py`, `debt_ledger.py`, `poteto.py`, `task_orchestrator.py`), 146 tests pass. npm publish jobs in IcyLoom/IcyCache now **skip cleanly** when `NPM_TOKEN` is absent (no more red runs). Commits: [osiris 1a6fcd7](https://github.com/MlkBlk-IT/osiris/commit/1a6fcd7) · [icy-loom 6ba80a9](https://github.com/MlkBlk-IT/icy-loom/commit/6ba80a9) · [icycache 7db94f4](https://github.com/MlkBlk-IT/icycache/commit/7db94f4)
 - **2026-11-29** · **IcyLoom v2.4.0** — code graph indexer (tree-sitter/ast + SQLite FTS5) + multi-agent MCP installer (`targets/`). [Commit](https://github.com/MlkBlk-IT/icy-loom/commit/e5a807c)
 - **2026-11-29** · **IcyCache v0.6.0** — CCR (Compress-Cache-Retrieve): large tool outputs stored compressed, recovered on demand by hash. [Commit](https://github.com/MlkBlk-IT/icycache/commit/38a1373)
 - **2026-11-29** · **Osiris v0.2.0** — poteto orchestrator + task_orchestrator, cavemem, tech-debt ledger. [Commit](https://github.com/MlkBlk-IT/osiris/commit/5d06355)
@@ -66,6 +67,7 @@ I'm **Malik Belkacemi**, an IT student at **EMICA** in Montréal, self-taught in
 
 | Date | Project | What shipped |
 |---|---|---|
+| **2026-11-29** | **Portfolio — CI green** | Osiris CI red on `ruff`: **38 lint errors → 0** (E501 line-wrapping in `tray.py`, `debt_ledger.py`, `poteto.py`, `task_orchestrator.py`); 146 tests pass. npm publish jobs in IcyLoom/IcyCache **skip cleanly** without `NPM_TOKEN`. Osiris commit [`1a6fcd7`](https://github.com/MlkBlk-IT/osiris/commit/1a6fcd7) · IcyLoom [`6ba80a9`](https://github.com/MlkBlk-IT/icy-loom/commit/6ba80a9) · IcyCache [`7db94f4`](https://github.com/MlkBlk-IT/icycache/commit/7db94f4) |
 | **2026-11-29** | **[IcyLoom](https://github.com/MlkBlk-IT/icy-loom) v2.4.0** | New **code graph indexer** (`src/icyloom/codegraph.py`) — project symbols extracted (tree-sitter → Python `ast` → regex) into a SQLite **FTS5** table, `index_project()`/`search()`. Plus a **multi-agent MCP installer** (`mcp_middleware/targets/`, per-agent JSON for Claude Code / Codex / OpenCode). API hardened (Path coercion). |
 | **2026-11-29** | **[IcyCache](https://github.com/MlkBlk-IT/icycache) v0.6.0** | **CCR (Compress-Cache-Retrieve)**: large tool outputs stored **compressed** (zlib, threshold 8192) and returned as a pointer/hash; `ccr_recover(id)` reloads the original on demand. Verified: `20000 -> 44 bytes`, roundtrip identical. |
 | **2026-11-29** | **[Osiris](https://github.com/MlkBlk-IT/osiris) v0.2.0** | **Poteto orchestrator** (plan→steps→status, resume-on-failure) + **task_orchestrator** (retry/resume), **cavemem** compact memory, **tech-debt ledger** (open/paid, priority, linked task). Verified runtime on isolated DB. |
