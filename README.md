@@ -53,6 +53,10 @@ I'm **Malik Belkacemi**, an IT student at **EMICA** in Montréal, self-taught in
 
 ## 🆕 Latest
 
+- **2026-11-29** · **IcyLoom v2.4.0** — code graph indexer (tree-sitter/ast + SQLite FTS5) + multi-agent MCP installer (`targets/`). [Commit](https://github.com/MlkBlk-IT/icy-loom/commit/e5a807c)
+- **2026-11-29** · **IcyCache v0.6.0** — CCR (Compress-Cache-Retrieve): large tool outputs stored compressed, recovered on demand by hash. [Commit](https://github.com/MlkBlk-IT/icycache/commit/38a1373)
+- **2026-11-29** · **Osiris v0.2.0** — poteto orchestrator + task_orchestrator, cavemem, tech-debt ledger. [Commit](https://github.com/MlkBlk-IT/osiris/commit/5d06355)
+
 - **2026-11-28** · **KYRX v0.4.0** — `kyrx://economy` exposes solo/fleet mode, local dashboard, system tray. [Release](https://github.com/MlkBlk-IT/kyrx/releases/tag/v0.4.0)
 - **2026-11-28** · **Portfolio security & privacy pass** — full-history secret scan on every public repo (gitleaks 8.30.1, 0 findings), noreply author identity, secret scanning + push protection, unified banner v5.
 - **2026-11-22** · **IcyLoom V2.3.0** — L2 semantic cache, CPU-only, off by default. [Release](https://github.com/MlkBlk-IT/icy-loom/releases/tag/v2.3.0)
@@ -62,6 +66,9 @@ I'm **Malik Belkacemi**, an IT student at **EMICA** in Montréal, self-taught in
 
 | Date | Project | What shipped |
 |---|---|---|
+| **2026-11-29** | **[IcyLoom](https://github.com/MlkBlk-IT/icy-loom) v2.4.0** | New **code graph indexer** (`src/icyloom/codegraph.py`) — project symbols extracted (tree-sitter → Python `ast` → regex) into a SQLite **FTS5** table, `index_project()`/`search()`. Plus a **multi-agent MCP installer** (`mcp_middleware/targets/`, per-agent JSON for Claude Code / Codex / OpenCode). API hardened (Path coercion). |
+| **2026-11-29** | **[IcyCache](https://github.com/MlkBlk-IT/icycache) v0.6.0** | **CCR (Compress-Cache-Retrieve)**: large tool outputs stored **compressed** (zlib, threshold 8192) and returned as a pointer/hash; `ccr_recover(id)` reloads the original on demand. Verified: `20000 -> 44 bytes`, roundtrip identical. |
+| **2026-11-29** | **[Osiris](https://github.com/MlkBlk-IT/osiris) v0.2.0** | **Poteto orchestrator** (plan→steps→status, resume-on-failure) + **task_orchestrator** (retry/resume), **cavemem** compact memory, **tech-debt ledger** (open/paid, priority, linked task). Verified runtime on isolated DB. |
 | **2026-11-28** | **[KYRX](https://github.com/MlkBlk-IT/kyrx) v0.4.0** | The plane exposes its coordination mode (`solo`/`fleet`) to clients via `kyrx://economy`; local web dashboard (`kyrx dashboard`) and system tray (`kyrx tray`, extra `tray`); `mypy --strict` 0 error. **205 tests** · **96.1%** token saving. MIT. [Release](https://github.com/MlkBlk-IT/kyrx/releases/tag/v0.4.0) |
 | **2026-11-28** | **Portfolio — security & privacy pass** | Full-history secret scan on every public repo (gitleaks 8.30.1, **0 findings**), git author identity moved to GitHub noreply, local network details redacted, GitHub secret scanning + push protection enabled, unified MLKBLK banner v5 across all repository READMEs. |
 | **2026-11-22** | **[KYRX](https://github.com/MlkBlk-IT/kyrx) v0.3.0** | First public release — handles not prose, deterministic reducers, fail-closed auth, hash-chained audit, WASM sandbox. **96.1%** token saving · **0.62 ms** p95 · **182 tests**. MIT. [Release](https://github.com/MlkBlk-IT/kyrx/releases/tag/v0.3.0) |
