@@ -8,7 +8,7 @@
 Local-first AI systems — MCP servers, context engines, caches and routing planes.<br/>
 Every number measured, every limit documented.
 
-<img src="https://img.shields.io/github/followers/MlkBlk-IT?style=for-the-badge&logo=github&label=Followers&labelColor=0b1f4d&color=4285f4" alt="Followers" /> <img src="https://img.shields.io/github/following/MlkBlk-IT?style=for-the-badge&logo=github&label=Following&labelColor=0b1f4d&color=34a853" alt="Following" /> <img src="https://img.shields.io/badge/repos-14-fbbc04?style=for-the-badge&logo=github&labelColor=0b1f4d" alt="14 public repos" />
+<img src="https://img.shields.io/github/followers/MlkBlk-IT?style=for-the-badge&logo=github&label=Followers&labelColor=0b1f4d&color=4285f4" alt="Followers" /> <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/MlkBlk-IT&query=following&prefix=%E2%86%95&label=Following&style=for-the-badge&labelColor=0b1f4d&color=34a853" alt="Following" /> <img src="https://img.shields.io/badge/repos-14-fbbc04?style=for-the-badge&logo=github&labelColor=0b1f4d" alt="14 public repos" />
 
 <a href="https://github.com/MlkBlk-IT?tab=repositories"><img src="https://img.shields.io/badge/open%20to-internships-34a853?style=for-the-badge&labelColor=0b1f4d" alt="open to internships" /></a> <img src="https://img.shields.io/badge/Montr%C3%A9al-QC-4285f4?style=for-the-badge&labelColor=0b1f4d" alt="Montréal, QC" /> <img src="https://img.shields.io/badge/CPU--only%20%C2%B7%200%20GPU-fbbc04?style=for-the-badge&labelColor=0b1f4d" alt="CPU-only, no GPU" /> <img src="https://img.shields.io/badge/100%25%20free--tier-ea4335?style=for-the-badge&labelColor=0b1f4d" alt="100% free-tier" />
 
