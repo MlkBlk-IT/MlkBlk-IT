@@ -5,8 +5,8 @@
 <br/>
 
 **AI Systems Architect · Montréal, Canada**<br/>
-Full-stack AI — local training, cloud orchestration, agent governance, security.<br/>
-Self-taught. Zero budget. Ships fast and proves it.
+Self-taught, full-stack AI — local training, inference, governance, security.<br/>
+CPU-only laptop. Zero budget. Learning fast.
 
 <img src="https://img.shields.io/github/followers/MlkBlk-IT?style=for-the-badge&logo=github&label=Followers&labelColor=0b1f4d&color=4285f4" alt="Followers" /> <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/MlkBlk-IT&query=following&prefix=%E2%86%95&label=Following&style=for-the-badge&labelColor=0b1f4d&color=34a853" alt="Following" /> <img src="https://img.shields.io/badge/repos-14-fbbc04?style=for-the-badge&logo=github&labelColor=0b1f4d" alt="14 public repos" />
 
@@ -40,17 +40,30 @@ Self-taught. Zero budget. Ships fast and proves it.
 
 ## 👋 Who I am
 
-I'm **Malik Belkacemi**. No computer science degree, no industry experience, no formal AI training. I'm an IT student at **EMICA** in Montréal — everything I know about AI systems, I taught myself.
+I'm **Malik Belkacemi**. No computer science degree, no industry experience, no formal AI training. I'm an IT student at **EMICA** in Montréal — everything I know about AI systems, I taught myself, one project at a time.
 
-**What I do.** I architect the **full AI stack** — not pieces of it. Local model training and fine-tuning on CPU-only hardware. Inference engines. Agent orchestration and governance. Context engineering. Caching and routing. Security and detection engineering. Homelab infrastructure. Cloud AI orchestration. I design the system, direct AI coding agents to build it, then verify every result with tests, benchmarks, and documented evidence.
+**What I do.** I try to build the **full AI stack** — local model training and fine-tuning on CPU-only hardware, inference engines, agent orchestration, context engineering, caching, routing, security, homelab infrastructure. I design the system, direct AI coding agents to help build it, then try to verify every result with tests and benchmarks. Sometimes it works, sometimes it doesn't — but the results are always documented honestly.
 
-**Vibe coding.** I don't write every line — I architect systems and direct agents to implement them. What's **verified** gets shipped. What's **experimental** gets labeled. What's **unknown** gets investigated. No hand-waving, no unverified claims, no AI-generated slop.
+**Vibe coding.** I don't write every line — I design systems and direct agents to implement them. What's **verified** gets shipped. What's **experimental** gets labeled. What's **unknown** gets investigated. No hand-waving, no unverified claims.
 
-**Why hire me.** I shipped **14 public repositories in 3 months** — gateways, context engines, caching layers, coordination planes, fine-tuning experiments, security labs — on one laptop, zero GPU, zero budget. I learn faster than most people I've met. I don't need hand-holding. I need a place where I can architect, build, and ship real AI infrastructure at full speed.
+**What I've shipped.** 14 public repositories in 3 months — on one laptop, zero GPU, zero budget. Not all of it is polished. But it's real, it's open, and it's mine. I'm still learning, and I learn fast.
 
-**What I'm looking for.** An **internship or apprenticeship** where I can build and ship — not just write code, but architect systems end-to-end. AI infra, security, platform — wherever the work is real.
+**What I'm looking for.** An **internship or apprenticeship** where I can build and learn — AI infra, security, platform — wherever the work is real and I can grow.
 
 **Interests:** Local AI · model training & fine-tuning · full-stack AI architecture · agent governance & AI safety · context engineering · cost-aware routing · detection engineering · homelab infrastructure · cloud AI orchestration.
+
+---
+
+<details>
+<summary><b>🇫🇷 En français</b></summary>
+
+Je m'appelle **Malik Belkacemi**. Étudiant en informatique à l'**EMICA** à Montréal — autodidacte en infrastructure IA et sécurité systèmes. Pas de diplôme en informatique, pas d'expérience industrielle, pas de formation formelle en IA. Tout ce que je sais, je l'ai appris seul, projet par projet.
+
+Ce que je fais : je construis des systèmes IA complets — entraînement local de modèles, inférence, orchestration d'agents, sécurité, infrastructure homelab — sur un laptop CPU-only, budget zéro. Je design, je dirige des agents IA pour implémenter, et je vérifie avec des tests et des benchmarks. Les résultats sont documentés, même quand ils échouent.
+
+Ce que je cherche : un **stage ou apprentissage** en IA, infrastructure ou sécurité — où le travail est réel et je peux apprendre vite.
+
+</details>
 
 ## 🗺️ Project map
 
