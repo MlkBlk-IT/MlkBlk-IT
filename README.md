@@ -4,9 +4,9 @@
 
 <br/>
 
-**AI Infrastructure & Agent-Platform builder · Montréal, Canada**<br/>
-Local-first AI systems — MCP servers, context engines, caches and routing planes.<br/>
-Every number measured, every limit documented.
+**AI Systems Architect · Montréal, Canada**<br/>
+Full-stack AI — local training, cloud orchestration, agent governance, security.<br/>
+Self-taught. Zero budget. Ships fast and proves it.
 
 <img src="https://img.shields.io/github/followers/MlkBlk-IT?style=for-the-badge&logo=github&label=Followers&labelColor=0b1f4d&color=4285f4" alt="Followers" /> <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/MlkBlk-IT&query=following&prefix=%E2%86%95&label=Following&style=for-the-badge&labelColor=0b1f4d&color=34a853" alt="Following" /> <img src="https://img.shields.io/badge/repos-14-fbbc04?style=for-the-badge&logo=github&labelColor=0b1f4d" alt="14 public repos" />
 
@@ -40,13 +40,17 @@ Every number measured, every limit documented.
 
 ## 👋 Who I am
 
-I'm **Malik Belkacemi**, an IT student at **EMICA** in Montréal, self-taught in AI infrastructure and systems security. I build the **plumbing AI agents run on** — MCP gateways, context engines, caches, routing — on one CPU-only laptop (32 GB RAM, no GPU) with 100% free-tier APIs.
+I'm **Malik Belkacemi**. No computer science degree, no industry experience, no formal AI training. I'm an IT student at **EMICA** in Montréal — everything I know about AI systems, I taught myself.
 
-**What I do — vibe coding.** I build with AI coding agents: I design the system, direct the agents, and then **verify what they produce** — tests, benchmarks, secret scans, documented results. I show what is verified, what is experimental, and what is still unknown.
+**What I do.** I architect the **full AI stack** — not pieces of it. Local model training and fine-tuning on CPU-only hardware. Inference engines. Agent orchestration and governance. Context engineering. Caching and routing. Security and detection engineering. Homelab infrastructure. Cloud AI orchestration. I design the system, direct AI coding agents to build it, then verify every result with tests, benchmarks, and documented evidence.
 
-**What I'm looking for.** An **internship or apprenticeship** (dev / infra / security) where I can build and ship real AI infrastructure, and keep learning fast.
+**Vibe coding.** I don't write every line — I architect systems and direct agents to implement them. What's **verified** gets shipped. What's **experimental** gets labeled. What's **unknown** gets investigated. No hand-waving, no unverified claims, no AI-generated slop.
 
-**Interests:** MCP ecosystem · context engineering · agent governance & AI safety · local-first compute · cost-aware routing · detection engineering · homelab infrastructure.
+**Why hire me.** I shipped **14 public repositories in 3 months** — gateways, context engines, caching layers, coordination planes, fine-tuning experiments, security labs — on one laptop, zero GPU, zero budget. I learn faster than most people I've met. I don't need hand-holding. I need a place where I can architect, build, and ship real AI infrastructure at full speed.
+
+**What I'm looking for.** An **internship or apprenticeship** where I can build and ship — not just write code, but architect systems end-to-end. AI infra, security, platform — wherever the work is real.
+
+**Interests:** Local AI · model training & fine-tuning · full-stack AI architecture · agent governance & AI safety · context engineering · cost-aware routing · detection engineering · homelab infrastructure · cloud AI orchestration.
 
 ## 🗺️ Project map
 
@@ -103,13 +107,13 @@ I'm **Malik Belkacemi**, an IT student at **EMICA** in Montréal, self-taught in
 <details>
 <summary><b>🧱 What I build</b></summary>
 
-IT student at **EMICA** (Montréal), self-taught in AI infrastructure and systems security. I build the **plumbing agents run on** — MCP gateways, context engines, multi-provider caches, routing planes, observability and audit trails. One CPU-only laptop (32 GB RAM, no GPU), 100% free-tier APIs.
+IT student at **EMICA** (Montréal), self-taught in AI infrastructure and systems security. I architect the **full AI stack** — local training and fine-tuning, inference engines, agent orchestration, caching, routing, security governance, homelab labs. One CPU-only laptop (32 GB RAM, no GPU), 100% free-tier APIs.
 
-| 🤖 AI infrastructure | 🧠 Context & orchestration | 🛡️ Security & systems |
+| 🤖 AI systems | 🧠 Training & orchestration | 🛡️ Security & infrastructure |
 |---|---|---|
-| MCP server gateways with governed registries, roles, approvals and audit. | Context engines, state governors, prefix integrity, loop guards, token budgets. | Active Directory, firewall hardening, Hyper-V labs. |
-| Multi-provider caching + routing with normalization and live metrics. | Agent-fleet coordination: handles instead of prose, deterministic reducers. | Every change documented and tested. |
-| CPU-only caching, semantic search, vector dashboards. | Benchmarks with honest saving/latency numbers. | Malware/RE in isolated VMs (authorized labs only). |
+| Full-stack AI architecture — local inference, agent fleets, context engines, governance. | Model fine-tuning (LoRA, CPU-only), RAG, semantic caching, embeddings, routing. | Active Directory, firewall hardening, Hyper-V labs, detection engineering. |
+| Multi-provider caching + routing with normalization and live metrics. | Agent orchestration: handles not prose, deterministic reducers, loop guards. | Malware/RE in isolated VMs (authorized labs only). Homelab infra. |
+| CPU-only AI — training, inference, vector search, benchmarks. | Every claim verified: tests, benchmarks, documented results. | Secret scanning, push protection, git history hygiene. |
 
 </details>
 
@@ -117,11 +121,11 @@ IT student at **EMICA** (Montréal), self-taught in AI infrastructure and system
 <summary><b>🧰 Skills & domains</b></summary>
 
 **Languages:** Python (`curl_cffi`, stdlib-first), PowerShell 7, JavaScript, SQLite/SQL, Kotlin, Bash<br/>
-**AI/LLM:** MCP (server + gateway), context engineering, semantic caching, embeddings (Qwen3), LoRA fine-tuning (CPU), RAG, agent orchestration, routing & observability<br/>
+**AI/LLM:** Full-stack AI architecture, model fine-tuning (LoRA, CPU-only), local inference, context engineering, semantic caching, embeddings (Qwen3), RAG, agent orchestration & governance, routing, observability<br/>
 **Infra/Systems:** Windows Server, Hyper-V, Active Directory, Linux/WSL2, networking, firewall hardening<br/>
 **Delivery:** packaging (PyPI, npm), CI (GitHub Actions matrix), versioning, changelogs, reproducible benchmarks
 
-`MCP` · `AI infrastructure` · `agent platforms` · `context engineering` · `multi-provider caching & routing` · `local-first AI` · `AI security / governance` · `observability` · `LoRA fine-tuning (CPU)` · `packaging / releases (PyPI, npm)` · `documented benchmarks` · `Hyper-V & AD labs` · `Android`
+`Full-stack AI architecture` · `model training & fine-tuning` · `local AI (CPU-only)` · `agent orchestration & governance` · `context engineering` · `semantic caching & routing` · `AI security / governance` · `cloud AI orchestration` · `detection engineering` · `observability` · `packaging / releases (PyPI, npm)` · `documented benchmarks` · `Hyper-V & AD labs` · `homelab infrastructure` · `Android`
 
 </details>
 
@@ -133,13 +137,13 @@ IT student at **EMICA** (Montréal), self-taught in AI infrastructure and system
 - Prefer local, reversible and low-cost solutions.
 - Build small, measure, document the result — no unverified claims.
 
-**Interests:** MCP ecosystem · context engineering · agent governance & AI safety · local-first compute · cost-aware routing · detection engineering · homelab infrastructure.
+**Interests:** Local AI · model training & fine-tuning · full-stack AI architecture · agent governance & AI safety · context engineering · cost-aware routing · detection engineering · homelab infrastructure · cloud AI orchestration.
 
 </details>
 
 ## 📬 Contact
 
-Montréal, QC · French / English · **Open to internships and apprenticeships** (dev / infra / security).
+Montréal, QC · French / English · **Open to internships and apprenticeships** (AI infra / security / platform architecture).
 Open a GitHub **issue or discussion** on any repo — that is the fastest channel.
 
 <div align="center">
