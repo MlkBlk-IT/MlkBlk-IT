@@ -4,8 +4,8 @@
 
 <br/>
 
-**IT Student · AI Infrastructure, Mobile Agents & Security · Montréal, Canada**<br/>
-Self-taught. Local models, desktop & mobile AI tooling, MCP infrastructure, security labs. One 32 GB laptop, 0 GPU, `$0` budget.
+**IT Student · Hybrid AI Systems & Product Builder · Montréal, Canada**<br/>
+Bridge between people, product vision, and AI engineering. Orchestrating local-first apps, agent infrastructure & security on one 32 GB CPU-only laptop (`$0` budget).
 
 <p>
   <img src="https://img.shields.io/github/followers/MlkBlk-IT?style=for-the-badge&logo=github&label=Followers&labelColor=0b1f4d&color=4285f4" alt="Followers" />
@@ -67,18 +67,20 @@ Running local AI today means jumping between 15 news tabs, Hugging Face, Ollama,
 
 ## About
 
-I'm Malik Belkacemi, an IT student at EMICA in Montréal. No AI bootcamp, no prior industry role, no GPU cluster. Everything here is designed, built, benchmarked, and broken on a single 32 GB Dell Latitude 5420 using free tiers and local tooling.
+I'm Malik Belkacemi, an IT student at EMICA in Montréal. I'm **completely transparent** about how I work: I don't pretend to be a traditional software developer who writes every line of code by hand. Instead, I bring a **hybrid profile built for where tech is going** — combining **systems thinking, product sense, clear human communication, and hands-on AI orchestration**.
 
-I work like modern systems builders do: I design the architecture, direct coding agents, write the tests and invariants, and verify every output against real runtime measurements. If a claim isn't backed by a passing test or a live probe, I don't publish it.
+My strength is sitting at the bridge between **people, product, and technology**: listening, understanding what actually matters to users, designing how systems and security boundaries fit together, directing AI coding agents to execute, and refusing to ship anything until it's verified by real tests or runtime measurements. Everything on this profile was scoped, tested, and shipped on a single 32 GB Dell Latitude 5420 (`0 GPU`, `$0` budget).
 
-I'm looking for an internship or apprenticeship in **AI infrastructure, agent systems, or security engineering** where I can ship real systems fast and learn from strong engineers.
+I love learning, I own what I don't know yet, and people trust me to get things done without ego. I'm looking for an internship or junior opportunity in **AI product & systems, technical orchestration, solutions architecture, infrastructure, or security** — inside a team where I can learn from experienced builders while helping turn ambitious ideas into shipped products.
 
 <details>
 <summary><b>Version française</b></summary>
 
-Je m'appelle Malik Belkacemi, étudiant en informatique à l'EMICA (Montréal). Autodidacte en infrastructure IA et sécurité : créateur d'**[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI)** (gestionnaire local de modèles IA, veille mondiale 140+ sources, audit supply-chain et serveur MCP natif), fine-tuning LoRA sur CPU, gouvernance d'agents et labs Active Directory. Tout est conçu, mesuré et vérifié sur un seul laptop 32 Go sans GPU, avec un budget de `0 $`.
+Je m'appelle Malik Belkacemi, étudiant en informatique à l'EMICA (Montréal). Je suis **totalement transparent** sur ma façon de travailler : je ne prétends pas être un développeur traditionnel qui sait tout coder à la main. J'apporte un **profil hybride tourné vers le futur** — à la croisée de la **vision système, du produit, de la communication humaine et de l'orchestration d'agents IA**.
 
-Je cherche un stage ou un apprentissage en **infrastructure IA, systèmes d'agents ou sécurité** où je peux livrer du concret rapidement.
+Ma force, c'est de faire le pont entre **les gens, le produit et la technique** : savoir parler aux humains, comprendre le vrai besoin, concevoir l'architecture et les limites de sécurité, piloter des agents IA pour exécuter vite, et vérifier chaque résultat par des tests réels avant de publier. Tout ici a été bâti et mesuré sur un seul laptop 32 Go sans GPU (`0 $` de budget).
+
+J'aime apprendre, je suis honnête sur ce que je maîtrise ou non, et on peut compter sur moi. Je cherche un stage ou un premier rôle en **produit & systèmes IA, orchestration technique, architecture solutions, infrastructure ou sécurité** dans une équipe où je peux grandir tout en livrant du concret.
 
 </details>
 
@@ -173,8 +175,8 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 
 ## Contact
 
-Montréal, QC · French & English · Open to internships and apprenticeships in AI systems, infrastructure, or security.  
-Fastest way to reach me: open an issue or discussion on **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI/issues)** or any repository.
+Montréal, QC · French & English · Open to internships and junior roles in **AI product & systems, technical orchestration, solutions architecture, infrastructure, or security**.  
+I enjoy talking with people — whether you're a recruiter, founder, or engineer, feel free to reach out by opening an issue or discussion on **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI/issues)** or **[Aurora](https://github.com/MlkBlk-IT/aurora-android/issues)**.
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=MlkBlk-IT&style=flat-square&color=4285f4&label=Profile+Views&labelColor=0b1f4d" alt="Profile views" /><br/>
