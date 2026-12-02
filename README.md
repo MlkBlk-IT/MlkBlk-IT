@@ -34,7 +34,7 @@ Running local AI today means jumping between 15 news tabs, Hugging Face, Ollama,
 - **Supply-Chain Security (`Grade A–F`):** Flags unsafe pickle files (`.bin`/`.pt`/`.ckpt`), inspects Jinja `chat_template` payloads, checks SHA-256 digests, and encrypts optional tokens via Windows DPAPI.
 - **Native Local MCP Server (`ACT-AI.exe --mcp`):** Plug Claude Code, Cursor, Antigravity, or Codex straight into your local verified AI index without burning web-search credits.
 
-> **Try it now:** The **[30-Day Free Preview](https://github.com/MlkBlk-IT/ACT-AI/releases)** is live on GitHub Releases (native compiled Windows x64 binary, SHA-256 verified, zero telemetry). The **Full Edition** shown in the repo screenshots is in final hardening and not publicly released yet — **[download the preview](https://github.com/MlkBlk-IT/ACT-AI/releases)** and open an issue with your feedback.
+> **Try it now:** The **[30-Day Evaluation Preview](https://github.com/MlkBlk-IT/ACT-AI/releases)** (time-limited trial, build expires `2027-01-01` UTC) is live on GitHub Releases — `SHA-256` verified, outbound domain manifest published, and network auditing (Wireshark/Procmon) explicitly permitted in `LICENSE`. Preview screenshots are front and center; Full Edition modules are in Roadmap. **[Download the preview](https://github.com/MlkBlk-IT/ACT-AI/releases)** and open an issue with your feedback.
 
 ---
 
@@ -63,7 +63,7 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 
 | System | Role | Measured Proof | Distribution |
 |---|---|---|---|
-| **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI)** | Local-first Windows desktop AI model manager, supply-chain security auditor (`A–F`), global AI wire & native MCP server (`--mcp`) | **140+** sources · **5,890+** open-weights · **17/17** tests · **0** telemetry · **~73 MB** RAM | Proprietary · [v3.0.0-preview](https://github.com/MlkBlk-IT/ACT-AI/releases) |
+| **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI)** | Local-first Windows desktop AI supply-chain auditor (`A–F`), native MCP server (`--mcp`), model hub & global AI wire | **140+** sources · **5,890+** open-weights · **17/17** tests · **~153 MB** engine (`250–400 MB` w/ WebView2) | Proprietary · [v3.0.0-preview](https://github.com/MlkBlk-IT/ACT-AI/releases) |
 | **[KYRX](https://github.com/MlkBlk-IT/kyrx)** | Content-addressed coordination plane for LLM agent fleets (handles over prose, deterministic reducers, hash-chained audit, WASM sandbox) | **96.1%** token reduction · **0.62 ms** p95 · **205** tests · `mypy --strict` 0 errors | MIT · [v0.4.0](https://github.com/MlkBlk-IT/kyrx/releases/tag/v0.4.0) |
 | **[IcyLoom](https://github.com/MlkBlk-IT/icy-loom)** | Fail-closed MCP tool gateway (single SQLite file, roles, approvals, drift detection, FTS5 codegraph indexer, optional L2 semantic cache) | **222** tools · **16** servers · **251** tests passed | [PyPI](https://pypi.org/project/icyloom/) · [v2.4.0](https://github.com/MlkBlk-IT/icy-loom/releases) |
 | **[Osiris](https://github.com/MlkBlk-IT/osiris)** | Cache-aware context engine & state governor (reference pruning, loop credit, honest `unverified` integrity, task orchestrator, tech-debt ledger) | **+71.48%** net savings @ 20k · **146** tests · `ruff` 0 errors | MIT · [v0.2.0](https://github.com/MlkBlk-IT/osiris/releases) |
