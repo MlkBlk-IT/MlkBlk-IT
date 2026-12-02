@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 280" width="1400" height="280" role="img" aria-labelledby="t d">
+  <title id="t">Aurora v1.4.0 Public Preview — Native Android for Hermes Agent</title>
+  <desc id="d">Click to view Aurora v1.4.0 screenshots, architecture, and preview for Hermes Agent on Android 12-16</desc>
+  <defs>
+    <style>
+      .pulse { animation: lp 2.2s ease-in-out infinite; transform-origin: 84px 54px; }
+      @keyframes lp { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:.4;transform:scale(.8);} }
+      @media (prefers-reduced-motion: reduce) { .pulse { animation: none !important; } }
+    </style>
+    <clipPath id="c"><rect width="1400" height="280" rx="30"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b14"/>
+      <stop offset=".6" stop-color="#0b172e"/>
+      <stop offset="1" stop-color="#11264a"/>
+    </linearGradient>
+    <linearGradient id="rgby" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff4a3d"/>
+      <stop offset=".33" stop-color="#ffc61a"/>
+      <stop offset=".66" stop-color="#6be04b"/>
+      <stop offset="1" stop-color="#2fa2ff"/>
+    </linearGradient>
+    <linearGradient id="cta" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6be04b"/>
+      <stop offset="1" stop-color="#2fa2ff"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#6be04b" stop-opacity=".18"/>
+    </linearGradient>
+    <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="44"/></filter>
+  </defs>
+
+  <g clip-path="url(#c)">
+    <rect width="1400" height="280" fill="url(#bg)"/>
+    <circle cx="1230" cy="40" r="155" fill="#2fa2ff" opacity=".24" filter="url(#gl)"/>
+    <circle cx="1120" cy="255" r="135" fill="#6be04b" opacity=".20" filter="url(#gl)"/>
+    <rect y="274" width="1400" height="6" fill="url(#rgby)"/>
+  </g>
+  <rect x="1" y="1" width="1398" height="278" rx="29" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+
+  <!-- Aurora Sparkle Icon -->
+  <g transform="translate(64 94)">
+    <rect width="78" height="78" rx="22" fill="rgba(47,162,255,0.12)" stroke="url(#rgby)" stroke-width="2.8"/>
+    <path d="M39 14 Q39 39 64 39 Q39 39 39 64 Q39 39 14 39 Q39 39 39 14 Z" fill="#ffffff"/>
+    <circle cx="20" cy="20" r="3.5" fill="#6be04b"/>
+    <circle cx="58" cy="58" r="3.5" fill="#2fa2ff"/>
+  </g>
+
+  <g font-family="Inter,'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,Arial,sans-serif">
+    <!-- Badge -->
+    <rect x="64" y="38" width="424" height="32" rx="16" fill="rgba(107,224,75,0.12)" stroke="rgba(107,224,75,0.48)" stroke-width="1.1"/>
+    <circle class="pulse" cx="84" cy="54" r="4.5" fill="#6be04b"/>
+    <text x="100" y="59" font-size="13" font-weight="700" letter-spacing="1.6" fill="#86efac">MOBILE PREVIEW · NATIVE ANDROID FOR HERMES</text>
+
+    <!-- Main copy -->
+    <text x="164" y="138" font-size="52" font-weight="800" letter-spacing="-1.2" fill="#ffffff">AURORA <tspan font-size="24" font-weight="600" fill="#6be04b">v1.4.0</tspan></text>
+    <text x="164" y="172" font-size="19" font-weight="500" fill="#cbd5e1">Native Kotlin + Compose client for Hermes Agent — SSE streaming, inline approvals, Markdown, Voice &amp; TTS.</text>
+
+    <!-- Metric pills -->
+    <rect x="64" y="206" width="194" height="34" rx="17" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+    <text x="161" y="228" font-size="13.5" font-weight="600" text-anchor="middle" fill="#eaf1ff">Android 12–16 Native</text>
+
+    <rect x="272" y="206" width="214" height="34" rx="17" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+    <text x="379" y="228" font-size="13.5" font-weight="600" text-anchor="middle" fill="#eaf1ff">iOS Premium Glass UI</text>
+
+    <rect x="500" y="206" width="208" height="34" rx="17" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+    <text x="604" y="228" font-size="13.5" font-weight="600" text-anchor="middle" fill="#eaf1ff">12/12 Tests · 0 Unsafe !!</text>
+
+    <rect x="722" y="206" width="218" height="34" rx="17" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+    <text x="831" y="228" font-size="13.5" font-weight="600" text-anchor="middle" fill="#6be04b">100% Self-Hosted E2E</text>
+
+    <!-- Right CTA Card -->
+    <rect x="1064" y="88" width="276" height="58" rx="16" fill="url(#cta)"/>
+    <text x="1202" y="123" font-size="18.5" font-weight="800" text-anchor="middle" fill="#070b14">Explore Preview →</text>
+    <text x="1202" y="172" font-size="13" font-weight="600" text-anchor="middle" fill="#94a3b8">Verified on Redmi Note 14 (API 36)</text>
+    <text x="1202" y="194" font-size="12" font-weight="500" text-anchor="middle" fill="#64748b">Free APK release coming · Zero 3rd-party</text>
+  </g>
+</svg>

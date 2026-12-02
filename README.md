@@ -1,16 +1,17 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v6.svg" width="100%" alt="MLKBLK — AI Systems Architect · Creator of ACT-AI" />
+<img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v7.svg" width="100%" alt="MLKBLK — AI Systems Architect · Creator of ACT-AI & Aurora" />
 
 <br/>
 
-**IT Student · AI Infrastructure & Security · Montréal, Canada**<br/>
-Self-taught. Local models, desktop AI tooling, MCP infrastructure, security labs. One 32 GB laptop, 0 GPU, `$0` budget.
+**IT Student · AI Infrastructure, Mobile Agents & Security · Montréal, Canada**<br/>
+Self-taught. Local models, desktop & mobile AI tooling, MCP infrastructure, security labs. One 32 GB laptop, 0 GPU, `$0` budget.
 
 <p>
   <img src="https://img.shields.io/github/followers/MlkBlk-IT?style=for-the-badge&logo=github&label=Followers&labelColor=0b1f4d&color=4285f4" alt="Followers" />
   <a href="https://github.com/MlkBlk-IT/ACT-AI/releases"><img src="https://img.shields.io/badge/ACT--AI-v3.0.0--preview-eab308?style=for-the-badge&logo=windows&logoColor=white&labelColor=0b1f4d" alt="ACT-AI Free Preview" /></a>
-  <img src="https://img.shields.io/badge/Public_Repos-15-fbbc04?style=for-the-badge&logo=github&labelColor=0b1f4d" alt="15 public repos" />
+  <a href="https://github.com/MlkBlk-IT/aurora-android"><img src="https://img.shields.io/badge/Aurora-v1.4.0--preview-6be04b?style=for-the-badge&logo=android&logoColor=white&labelColor=0b1f4d" alt="Aurora Android Preview" /></a>
+  <img src="https://img.shields.io/badge/Public_Repos-16-fbbc04?style=for-the-badge&logo=github&labelColor=0b1f4d" alt="16 public repos" />
   <a href="https://github.com/MlkBlk-IT?tab=repositories"><img src="https://img.shields.io/badge/Open_to_Internships-34a853?style=for-the-badge&labelColor=0b1f4d" alt="Open to internships" /></a>
   <img src="https://img.shields.io/badge/CPU_Only_%C2%B7_0_GPU-ea4335?style=for-the-badge&labelColor=0b1f4d" alt="CPU-only, 0 GPU" />
 </p>
@@ -35,6 +36,32 @@ Running local AI today means jumping between 15 news tabs, Hugging Face, Ollama,
 - **Native Local MCP Server (`ACT-AI.exe --mcp`):** Plug Claude Code, Cursor, Antigravity, or Codex straight into your local verified AI index without burning web-search credits.
 
 > **Try it now:** The **[30-Day Evaluation Preview](https://github.com/MlkBlk-IT/ACT-AI/releases)** (time-limited trial, build expires `2027-01-01` UTC) is live on GitHub Releases — `SHA-256` verified, outbound domain manifest published, and network auditing (Wireshark/Procmon) explicitly permitted in `LICENSE`. Preview screenshots are front and center; Full Edition modules are in Roadmap. **[Download the preview](https://github.com/MlkBlk-IT/ACT-AI/releases)** and open an issue with your feedback.
+
+---
+
+## Just Shipped — Aurora `v1.4.0` Preview (Native Android for Hermes Agent)
+
+<p align="center">
+  <a href="https://github.com/MlkBlk-IT/aurora-android">
+    <img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/aurora-announcement.svg" width="100%" alt="Aurora v1.4.0 Preview — Native Android client for Hermes Agent" />
+  </a>
+</p>
+
+**[Aurora](https://github.com/MlkBlk-IT/aurora-android)** is the first native Android client built from scratch for **Hermes Agent** (**Kotlin 2.1 + Jetpack Compose**, Android `12–16`, verified on Redmi Note 14 / API 36) — designed with an **iOS Premium Glass** interface (Light & Dark) and a **100% self-hosted, zero third-party** architecture.
+
+- **Native SSE Console & Inline Security Guards:** Real-time token streaming, rotation-safe `ChatViewModel` (`30 fps` UI throttling), live model + thinking pickers, context gauge, and inline `Allow once / Session / Deny` command approval cards.
+- **Built for Daily Mobile Workflows:** Pure-Kotlin Markdown renderer + copyable code blocks, on-device Android **Voice & TTS**, **Share-to-Aurora** (`ACTION_SEND` from any app), customizable **Prompt Shortcuts**, and an **Interactive Offline Demo Mode**.
+- **Security & Sovereignty:** Hardware Android Keystore (`EncryptedSharedPreferences`), deep-link confirmation guard, loopback-only cleartext, and self-hosted blind Go WebSocket relay (`AES-256-GCM` E2E, Phase 2).
+
+<p align="center">
+  <a href="https://github.com/MlkBlk-IT/aurora-android"><img src="https://raw.githubusercontent.com/MlkBlk-IT/aurora-android/main/screenshots/home-light.png" width="180" alt="Aurora Home Light" /></a>
+  &nbsp;
+  <a href="https://github.com/MlkBlk-IT/aurora-android"><img src="https://raw.githubusercontent.com/MlkBlk-IT/aurora-android/main/screenshots/home-dark.png" width="180" alt="Aurora Home Dark" /></a>
+  &nbsp;
+  <a href="https://github.com/MlkBlk-IT/aurora-android"><img src="https://raw.githubusercontent.com/MlkBlk-IT/aurora-android/main/screenshots/chat-markdown-dark.png" width="180" alt="Aurora Console Markdown" /></a>
+  &nbsp;
+  <a href="https://github.com/MlkBlk-IT/aurora-android"><img src="https://raw.githubusercontent.com/MlkBlk-IT/aurora-android/main/screenshots/tools-dark.png" width="180" alt="Aurora Tools" /></a>
+</p>
 
 ---
 
@@ -64,6 +91,7 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 | System | Role | Measured Proof | Distribution |
 |---|---|---|---|
 | **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI)** | Local-first Windows desktop AI supply-chain auditor (`A–F`), native MCP server (`--mcp`), model hub & global AI wire | **140+** sources · **5,890+** open-weights · **17/17** tests · **~153 MB** engine (`250–400 MB` w/ WebView2) | Proprietary · [v3.0.0-preview](https://github.com/MlkBlk-IT/ACT-AI/releases) |
+| **[Aurora](https://github.com/MlkBlk-IT/aurora-android)** | Native Android command center for Hermes Agent (Kotlin + Compose, iOS Premium Glass Light/Dark, SSE, inline approvals, Markdown, Voice/TTS, self-hosted E2E) | **28** Kotlin modules · **12/12** unit tests · **0** `!!` · Verified on **Android 16** (Redmi Note 14) | Proprietary · [v1.4.0-preview](https://github.com/MlkBlk-IT/aurora-android) |
 | **[KYRX](https://github.com/MlkBlk-IT/kyrx)** | Content-addressed coordination plane for LLM agent fleets (handles over prose, deterministic reducers, hash-chained audit, WASM sandbox) | **96.1%** token reduction · **0.62 ms** p95 · **205** tests · `mypy --strict` 0 errors | MIT · [v0.4.0](https://github.com/MlkBlk-IT/kyrx/releases/tag/v0.4.0) |
 | **[IcyLoom](https://github.com/MlkBlk-IT/icy-loom)** | Fail-closed MCP tool gateway (single SQLite file, roles, approvals, drift detection, FTS5 codegraph indexer, optional L2 semantic cache) | **222** tools · **16** servers · **251** tests passed | [PyPI](https://pypi.org/project/icyloom/) · [v2.4.0](https://github.com/MlkBlk-IT/icy-loom/releases) |
 | **[Osiris](https://github.com/MlkBlk-IT/osiris)** | Cache-aware context engine & state governor (reference pruning, loop credit, honest `unverified` integrity, task orchestrator, tech-debt ledger) | **+71.48%** net savings @ 20k · **146** tests · `ruff` 0 errors | MIT · [v0.2.0](https://github.com/MlkBlk-IT/osiris/releases) |
@@ -72,6 +100,7 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 
 <p align="center">
   <a href="https://github.com/MlkBlk-IT/ACT-AI/releases"><img src="https://img.shields.io/badge/ACT--AI-v3.0.0--preview-eab308?style=flat-square&labelColor=0b1f4d" alt="ACT-AI release" /></a>
+  <a href="https://github.com/MlkBlk-IT/aurora-android"><img src="https://img.shields.io/badge/Aurora-v1.4.0--preview-6be04b?style=flat-square&labelColor=0b1f4d" alt="Aurora preview" /></a>
   <a href="https://github.com/MlkBlk-IT/kyrx/releases"><img src="https://img.shields.io/github/v/release/MlkBlk-IT/kyrx?style=flat-square&label=KYRX&labelColor=0b1f4d&color=4285f4" alt="KYRX release" /></a>
   <a href="https://github.com/MlkBlk-IT/icy-loom/releases"><img src="https://img.shields.io/github/v/release/MlkBlk-IT/icy-loom?style=flat-square&label=IcyLoom&labelColor=0b1f4d&color=4285f4" alt="IcyLoom release" /></a>
   <a href="https://github.com/MlkBlk-IT/osiris/releases"><img src="https://img.shields.io/github/v/release/MlkBlk-IT/osiris?style=flat-square&label=Osiris&labelColor=0b1f4d&color=4285f4" alt="Osiris release" /></a>
@@ -90,7 +119,7 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 
 | Domain | Repositories |
 |---|---|
-| **Products & Native Apps** | **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI)** · [icycache](https://github.com/MlkBlk-IT/icycache) · [smart-ram-booster](https://github.com/MlkBlk-IT/smart-ram-booster) |
+| **Products & Native Apps** | **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI)** · **[aurora-android](https://github.com/MlkBlk-IT/aurora-android)** · [icycache](https://github.com/MlkBlk-IT/icycache) · [smart-ram-booster](https://github.com/MlkBlk-IT/smart-ram-booster) |
 | **MCP & Agent Infrastructure** | [kyrx](https://github.com/MlkBlk-IT/kyrx) · [icy-loom](https://github.com/MlkBlk-IT/icy-loom) · [osiris](https://github.com/MlkBlk-IT/osiris) · [mcp-loom-mcp](https://github.com/MlkBlk-IT/mcp-loom-mcp) · [Mcp-QadGraph](https://github.com/MlkBlk-IT/Mcp-QadGraph) |
 | **Security & AI Labs** | [Lab-SRV1](https://github.com/MlkBlk-IT/Lab-SRV1) · [Redmi-Note-10-HomeLab](https://github.com/MlkBlk-IT/Redmi-Note-10-HomeLab) · [LoFT](https://github.com/MlkBlk-IT/LoFT) · [OpenClaw](https://github.com/MlkBlk-IT/OpenClaw) |
 | **Runtime Documentation** | [hermes-environment](https://github.com/MlkBlk-IT/hermes-environment) |
@@ -99,6 +128,7 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 
 ## Recent Engineering Log
 
+- **2026-12-02** · **[Aurora](https://github.com/MlkBlk-IT/aurora-android)**: shipped `v1.4.0-preview` public showcase — native Android client for Hermes Agent (`28` Kotlin + Jetpack Compose modules, `12/12` unit tests, `0` unsafe `!!`, iOS Premium Glass Light/Dark, `ChatViewModel`, rich Markdown, on-device Voice/TTS, inline approvals, Share-to-Aurora, Interactive Demo Mode; verified on physical Redmi Note 14 / Android 16).
 - **2026-12-02** · **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI)**: published `v3.0.0-preview` (30-day Windows x64 Free Preview binary compiled with Nuitka native C core + sealed in-memory frontend, `SHA-256` verified, read-only `ACT-AI.exe --mcp`, `140+` global feeds, hardware-aware model hub, supply-chain `A–F` trust scoring).
 - **2026-12-02** · **[hermes-environment](https://github.com/MlkBlk-IT/hermes-environment)**: upgraded live runtime record to Hermes `v0.23.5` (`config.yaml` v54, 4,734 lines). Retired external proxy/context middleware in favor of native `prompt_caching` (`1h`), `micro_compact`, and `84` fallback routes; pruned active MCP footprint (`78 → 8` active); expanded cron to `11` jobs (`584` sessions, `838.9M` tokens). [`308f645`](https://github.com/MlkBlk-IT/hermes-environment/commit/308f645)
 - **2026-11-30** · **[KYRX](https://github.com/MlkBlk-IT/kyrx)**: executed `doom.wasm` inside the WASM sandbox under real fuel/memory quotas ([`46fba47`](https://github.com/MlkBlk-IT/kyrx/commit/46fba47)), verified the `D13` dependency floor ([`f2f4bf3`](https://github.com/MlkBlk-IT/kyrx/commit/f2f4bf3)), and added CLI + router tests with injected `httpx` transport ([`90cbba0`](https://github.com/MlkBlk-IT/kyrx/commit/90cbba0)).
@@ -126,9 +156,9 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 
 | Area | Tools & Focus |
 |---|---|
-| **Languages** | Python (stdlib-first, `curl_cffi`, FastAPI, SQLite/FTS5, Nuitka native C), C# (Win32 `psapi`/`ntdll`), PowerShell 7, TypeScript/JS, Bash, Kotlin |
-| **AI & Agents** | Desktop local-AI systems (`ACT-AI`), MCP server architecture, context compression, prompt caching, semantic search (Qdrant + Qwen3 embeddings), CPU-only LoRA fine-tuning (PyTorch/PEFT), multi-provider fallback routing |
-| **Security & Infra** | AI supply-chain auditing (pickle/Jinja/SHA-256), DPAPI secret protection, Active Directory, Windows Server 2025, Hyper-V, firewall hardening, detection engineering, Linux/WSL2 |
+| **Languages** | Python (stdlib-first, `curl_cffi`, FastAPI, SQLite/FTS5, Nuitka native C), Kotlin (Jetpack Compose, Coroutines/StateFlow, OkHttp SSE), Go, C# (Win32 `psapi`/`ntdll`), PowerShell 7, TypeScript/JS, Bash |
+| **AI & Agents** | Desktop & mobile local-AI systems (`ACT-AI`, `Aurora`), MCP server architecture, context compression, prompt caching, semantic search (Qdrant + Qwen3 embeddings), CPU-only LoRA fine-tuning (PyTorch/PEFT), multi-provider fallback routing |
+| **Security & Infra** | AI supply-chain auditing (pickle/Jinja/SHA-256), Windows DPAPI & Android Hardware Keystore, E2E AES-256-GCM relays, Active Directory, Windows Server 2025, Hyper-V, firewall hardening, detection engineering, Linux/WSL2 |
 | **Delivery** | Native x64 binaries (Nuitka), PyPI & npm packaging, GitHub Actions CI matrices, reproducible benchmarks, strict typing (`mypy --strict`, `ruff`) |
 
 ---
