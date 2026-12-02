@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 650" width="1400" height="650" role="img" aria-labelledby="t d">
+  <title id="t">MLKBLK-IT project map v3</title>
+  <desc id="d">Hub-and-spoke topology map of 14 repositories including ACT-AI and Aurora Android, grouped by MCP, Product &amp; Apps, Labs, and Docs</desc>
+  <defs>
+    <style>
+      .hub-aura { animation: auraBreath 6s ease-in-out infinite; transform-origin: 700px 305px; }
+      .hub-pulse { animation: hubRadar 4.2s ease-out infinite; transform-origin: 700px 305px; }
+      .sig-b { stroke-dasharray: 24 282; animation: sigFlow 3.8s linear infinite; }
+      .sig-b2 { stroke-dasharray: 24 282; animation: sigFlow 4.3s linear 0.7s infinite; }
+      .sig-b3 { stroke-dasharray: 24 282; animation: sigFlow 3.5s linear 1.3s infinite; }
+      .sig-y { stroke-dasharray: 26 280; animation: sigFlow 3.4s linear 0.2s infinite; }
+      .sig-y2 { stroke-dasharray: 24 282; animation: sigFlow 4.1s linear 0.8s infinite; }
+      .sig-a { stroke-dasharray: 26 280; animation: sigFlow 3.6s linear 0.5s infinite; }
+      .sig-g { stroke-dasharray: 24 282; animation: sigFlow 4.2s linear 0.9s infinite; }
+      .sig-g2 { stroke-dasharray: 24 282; animation: sigFlow 4.6s linear 1.6s infinite; }
+      .sig-r { stroke-dasharray: 18 140; animation: sigFlowShort 2.8s linear infinite; }
+      @keyframes auraBreath { 0%, 100% { transform: scale(1); opacity: .26; } 50% { transform: scale(1.10); opacity: .40; } }
+      @keyframes hubRadar { 0% { transform: scale(1); opacity: .50; } 100% { transform: scale(1.34); opacity: 0; } }
+      @keyframes sigFlow { from { stroke-dashoffset: 306; } to { stroke-dashoffset: 0; } }
+      @keyframes sigFlowShort { from { stroke-dashoffset: 158; } to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .hub-aura, .hub-pulse, .sig-b, .sig-b2, .sig-b3, .sig-y, .sig-y2, .sig-a, .sig-g, .sig-g2, .sig-r { animation: none !important; }
+      }
+    </style>
+
+    <clipPath id="k"><rect width="1400" height="650" rx="36"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f4d"/>
+      <stop offset=".55" stop-color="#0f2a63"/>
+      <stop offset="1" stop-color="#143a82"/>
+    </linearGradient>
+    <linearGradient id="sp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4285f4"/>
+      <stop offset=".33" stop-color="#ea4335"/>
+      <stop offset=".66" stop-color="#fbbc04"/>
+      <stop offset="1" stop-color="#34a853"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".04"/>
+    </linearGradient>
+    <linearGradient id="pillGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fde68a" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity=".10"/>
+    </linearGradient>
+    <linearGradient id="pillAurora" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6be04b" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#2fa2ff" stop-opacity=".14"/>
+    </linearGradient>
+    <linearGradient id="glassEdge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".10"/>
+    </linearGradient>
+    <radialGradient id="hubGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#4285f4" stop-opacity=".50"/>
+      <stop offset=".55" stop-color="#6be04b" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#0b1f4d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#ffffff" fill-opacity=".12"/>
+    </pattern>
+    <radialGradient id="gridFade" cx="50%" cy="48%" r="55%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".90"/>
+      <stop offset=".7" stop-color="#ffffff" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask"><rect width="1400" height="650" fill="url(#gridFade)"/></mask>
+  </defs>
+
+  <g clip-path="url(#k)">
+    <rect width="1400" height="650" fill="url(#bg)"/>
+    <rect width="1400" height="650" fill="url(#grid)" mask="url(#gridMask)"/>
+    <circle class="hub-aura" cx="700" cy="305" r="235" fill="url(#hubGlow)"/>
+    <rect x="0" y="0" width="1400" height="1.5" fill="#ffffff" fill-opacity=".20"/>
+    <rect y="640" width="1400" height="10" fill="url(#sp)"/>
+  </g>
+  <rect x="1" y="1" width="1398" height="648" rx="35" fill="none" stroke="url(#glassEdge)" stroke-width="1.6"/>
+
+  <!-- Base spoke rails -->
+  <g fill="none" stroke-width="2" opacity=".30" stroke-linecap="round">
+    <path d="M628 305 C 520 305, 464 140, 344 140" stroke="#4285f4"/>
+    <path d="M628 305 C 520 305, 464 206, 344 206" stroke="#4285f4"/>
+    <path d="M628 305 C 520 305, 464 272, 344 272" stroke="#4285f4"/>
+    <path d="M628 305 C 520 305, 464 338, 344 338" stroke="#4285f4"/>
+    <path d="M628 305 C 520 305, 464 404, 344 404" stroke="#4285f4"/>
+    <!-- Products & Apps · 4 -->
+    <path d="M772 305 C 880 305, 936 106, 1056 106" stroke="#fde68a" stroke-width="2.6" opacity=".55"/>
+    <path d="M772 305 C 880 305, 936 168, 1056 168" stroke="#6be04b" stroke-width="2.6" opacity=".55"/>
+    <path d="M772 305 C 880 305, 936 226, 1056 226" stroke="#fbbc04"/>
+    <path d="M772 305 C 880 305, 936 284, 1056 284" stroke="#fbbc04"/>
+    <!-- Labs · 4 -->
+    <path d="M772 305 C 880 305, 936 392, 1056 392" stroke="#34a853"/>
+    <path d="M772 305 C 880 305, 936 452, 1056 452" stroke="#34a853"/>
+    <path d="M772 305 C 880 305, 936 512, 1056 512" stroke="#34a853"/>
+    <path d="M772 305 C 880 305, 936 572, 1056 572" stroke="#34a853"/>
+    <!-- Docs · 1 -->
+    <path d="M700 389 L700 536" stroke="#ea4335"/>
+  </g>
+
+  <!-- Animated signal pulses -->
+  <g fill="none" stroke-width="2.5" stroke-linecap="round">
+    <path class="sig-b" d="M628 305 C 520 305, 464 140, 344 140" stroke="#4285f4"/>
+    <path class="sig-b2" d="M628 305 C 520 305, 464 206, 344 206" stroke="#4285f4"/>
+    <path class="sig-b3" d="M628 305 C 520 305, 464 272, 344 272" stroke="#4285f4"/>
+    <path class="sig-b" d="M628 305 C 520 305, 464 338, 344 338" stroke="#4285f4"/>
+    <path class="sig-b2" d="M628 305 C 520 305, 464 404, 344 404" stroke="#4285f4"/>
+    <path class="sig-y" d="M772 305 C 880 305, 936 106, 1056 106" stroke="#fde68a" stroke-width="3.2"/>
+    <path class="sig-a" d="M772 305 C 880 305, 936 168, 1056 168" stroke="#6be04b" stroke-width="3.2"/>
+    <path class="sig-y2" d="M772 305 C 880 305, 936 226, 1056 226" stroke="#fbbc04"/>
+    <path class="sig-y" d="M772 305 C 880 305, 936 284, 1056 284" stroke="#fbbc04"/>
+    <path class="sig-g" d="M772 305 C 880 305, 936 392, 1056 392" stroke="#34a853"/>
+    <path class="sig-g2" d="M772 305 C 880 305, 936 452, 1056 452" stroke="#34a853"/>
+    <path class="sig-g" d="M772 305 C 880 305, 936 512, 1056 512" stroke="#34a853"/>
+    <path class="sig-g2" d="M772 305 C 880 305, 936 572, 1056 572" stroke="#34a853"/>
+    <path class="sig-r" d="M700 389 L700 536" stroke="#ea4335"/>
+  </g>
+
+  <!-- Central Hub -->
+  <circle class="hub-pulse" cx="700" cy="305" r="84" fill="none" stroke="url(#sp)" stroke-width="1.5"/>
+  <circle cx="700" cy="305" r="95" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="1" stroke-dasharray="4 10">
+    <animateTransform attributeName="transform" type="rotate" from="0 700 305" to="360 700 305" dur="28s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="700" cy="305" r="84" fill="none" stroke="url(#sp)" stroke-width="3">
+    <animateTransform attributeName="transform" type="rotate" from="0 700 305" to="360 700 305" dur="18s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="700" cy="305" r="72" fill="#0b1f4d" stroke="#ffffff" stroke-opacity=".75" stroke-width="2.2"/>
+
+  <g font-family="Inter,'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,Arial,sans-serif">
+    <text x="700" y="309" font-size="26" font-weight="800" letter-spacing="0.5" text-anchor="middle" fill="#ffffff">MLKBLK</text>
+    <text x="700" y="329" font-size="12" font-weight="600" letter-spacing="2.2" text-anchor="middle" fill="#8fa8d8">14 REPOS</text>
+
+    <!-- Category Headers -->
+    <text x="48" y="84" font-size="14" font-weight="700" letter-spacing="3" fill="#4285f4">MCP · 5</text>
+    <text x="1056" y="60" font-size="14" font-weight="700" letter-spacing="3" fill="#fde68a">PRODUCT &amp; APPS · 4</text>
+    <text x="1056" y="352" font-size="14" font-weight="700" letter-spacing="3" fill="#34a853">LABS · 4</text>
+    <text x="552" y="518" font-size="14" font-weight="700" letter-spacing="3" fill="#ea4335">DOCS · 1</text>
+
+    <!-- MCP · 5 -->
+    <rect x="48" y="117" width="296" height="46" rx="23" fill="url(#pill)" stroke="#4285f4" stroke-opacity=".85" stroke-width="1.5"/>
+    <circle cx="72" cy="140" r="5.5" fill="#4285f4"/>
+    <text x="88" y="137" font-size="15.5" font-weight="700" fill="#ffffff">kyrx</text>
+    <text x="88" y="153" font-size="11.5" fill="#c9d8f5">agent-fleet coordination plane</text>
+
+    <rect x="48" y="183" width="296" height="46" rx="23" fill="url(#pill)" stroke="#4285f4" stroke-opacity=".85" stroke-width="1.5"/>
+    <circle cx="72" cy="206" r="5.5" fill="#4285f4"/>
+    <text x="88" y="203" font-size="15.5" font-weight="700" fill="#ffffff">icy-loom</text>
+    <text x="88" y="219" font-size="11.5" fill="#c9d8f5">governed MCP tool gateway</text>
+
+    <rect x="48" y="249" width="296" height="46" rx="23" fill="url(#pill)" stroke="#4285f4" stroke-opacity=".85" stroke-width="1.5"/>
+    <circle cx="72" cy="272" r="5.5" fill="#4285f4"/>
+    <text x="88" y="269" font-size="15.5" font-weight="700" fill="#ffffff">osiris</text>
+    <text x="88" y="285" font-size="11.5" fill="#c9d8f5">context engine &amp; state governor</text>
+
+    <rect x="48" y="315" width="296" height="46" rx="23" fill="url(#pill)" stroke="#4285f4" stroke-opacity=".85" stroke-width="1.5"/>
+    <circle cx="72" cy="338" r="5.5" fill="#4285f4"/>
+    <text x="88" y="335" font-size="15.5" font-weight="700" fill="#ffffff">mcp-loom-mcp</text>
+    <text x="88" y="351" font-size="11.5" fill="#c9d8f5">portable MCP context server</text>
+
+    <rect x="48" y="381" width="296" height="46" rx="23" fill="url(#pill)" stroke="#4285f4" stroke-opacity=".85" stroke-width="1.5"/>
+    <circle cx="72" cy="404" r="5.5" fill="#4285f4"/>
+    <text x="88" y="401" font-size="15.5" font-weight="700" fill="#ffffff">Mcp-QadGraph</text>
+    <text x="88" y="417" font-size="11.5" fill="#c9d8f5">Qdrant visual control plane</text>
+
+    <!-- PRODUCT & APPS · 4 (ACT-AI + Aurora Flagships Highlighted!) -->
+    <rect x="1056" y="82" width="296" height="48" rx="24" fill="url(#pillGold)" stroke="#fde68a" stroke-opacity=".95" stroke-width="2"/>
+    <circle cx="1080" cy="106" r="6" fill="#fde68a"/>
+    <text x="1096" y="103" font-size="16" font-weight="800" fill="#ffffff">ACT-AI</text>
+    <rect x="1282" y="94" width="52" height="20" rx="10" fill="#fde68a"/>
+    <text x="1308" y="108" font-size="10" font-weight="800" text-anchor="middle" fill="#091021">NEW</text>
+    <text x="1096" y="120" font-size="11.5" fill="#fde68a">local AI hub, security &amp; MCP</text>
+
+    <rect x="1056" y="144" width="296" height="48" rx="24" fill="url(#pillAurora)" stroke="#6be04b" stroke-opacity=".95" stroke-width="2"/>
+    <circle cx="1080" cy="168" r="6" fill="#6be04b"/>
+    <text x="1096" y="165" font-size="16" font-weight="800" fill="#ffffff">aurora-android</text>
+    <rect x="1282" y="156" width="52" height="20" rx="10" fill="#6be04b"/>
+    <text x="1308" y="170" font-size="10" font-weight="800" text-anchor="middle" fill="#070b14">NEW</text>
+    <text x="1096" y="182" font-size="11.5" fill="#bbf7d0">Android client for Hermes Agent</text>
+
+    <rect x="1056" y="204" width="296" height="44" rx="22" fill="url(#pill)" stroke="#fbbc04" stroke-opacity=".80" stroke-width="1.5"/>
+    <circle cx="1080" cy="226" r="5.5" fill="#fbbc04"/>
+    <text x="1096" y="223" font-size="15.5" font-weight="700" fill="#ffffff">icycache</text>
+    <text x="1096" y="239" font-size="11.5" fill="#c9d8f5">LLM gateway + local cache</text>
+
+    <rect x="1056" y="262" width="296" height="44" rx="22" fill="url(#pill)" stroke="#fbbc04" stroke-opacity=".80" stroke-width="1.5"/>
+    <circle cx="1080" cy="284" r="5.5" fill="#fbbc04"/>
+    <text x="1096" y="281" font-size="15.5" font-weight="700" fill="#ffffff">smart-ram-booster</text>
+    <text x="1096" y="297" font-size="11.5" fill="#c9d8f5">Windows 11 RAM optimizer</text>
+
+    <!-- LABS · 4 -->
+    <rect x="1056" y="370" width="296" height="44" rx="22" fill="url(#pill)" stroke="#34a853" stroke-opacity=".85" stroke-width="1.5"/>
+    <circle cx="1080" cy="392" r="5.5" fill="#34a853"/>
+    <text x="1096" y="389" font-size="15.5" font-weight="700" fill="#ffffff">Lab-SRV1</text>
+    <text x="1096" y="405" font-size="11.5" fill="#c9d8f5">AD &amp; firewall hardening lab</text>
+
+    <rect x="1056" y="430" width="296" height="44" rx="22" fill="url(#pill)" stroke="#34a853" stroke-opacity=".85" stroke-width="1.5"/>
+    <circle cx="1080" cy="452" r="5.5" fill="#34a853"/>
+    <text x="1096" y="449" font-size="15.5" font-weight="700" fill="#ffffff">Redmi-Note-10-HomeLab</text>
+    <text x="1096" y="465" font-size="11.5" fill="#c9d8f5">Android phone as Linux server</text>
+
+    <rect x="1056" y="490" width="296" height="44" rx="22" fill="url(#pill)" stroke="#34a853" stroke-opacity=".85" stroke-width="1.5"/>
+    <circle cx="1080" cy="512" r="5.5" fill="#34a853"/>
+    <text x="1096" y="509" font-size="15.5" font-weight="700" fill="#ffffff">LoFT</text>
+    <text x="1096" y="525" font-size="11.5" fill="#c9d8f5">CPU-only LoRA fine-tuning</text>
+
+    <rect x="1056" y="550" width="296" height="44" rx="22" fill="url(#pill)" stroke="#34a853" stroke-opacity=".85" stroke-width="1.5"/>
+    <circle cx="1080" cy="572" r="5.5" fill="#34a853"/>
+    <text x="1096" y="569" font-size="15.5" font-weight="700" fill="#ffffff">OpenClaw</text>
+    <text x="1096" y="585" font-size="11.5" fill="#c9d8f5">hybrid local + cloud AI lab</text>
+
+    <!-- DOCS · 1 -->
+    <rect x="552" y="536" width="296" height="46" rx="23" fill="url(#pill)" stroke="#ea4335" stroke-opacity=".85" stroke-width="1.5"/>
+    <circle cx="576" cy="559" r="5.5" fill="#ea4335"/>
+    <text x="592" y="556" font-size="15.5" font-weight="700" fill="#ffffff">hermes-environment</text>
+    <text x="592" y="572" font-size="11.5" fill="#c9d8f5">CPU-only agent install, documented</text>
+
+    <!-- Footer signature -->
+    <text x="700" y="622" font-size="12" font-weight="600" letter-spacing="2.2" text-anchor="middle" fill="#8fa8d8">MALIK BELKACEMI · MLKBLK-IT · MONTRÉAL</text>
+  </g>
+</svg>

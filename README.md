@@ -114,7 +114,7 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 ## Ecosystem Map
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/projects-map-v2.svg" width="100%" alt="MLKBLK-IT repository topology map v2" />
+  <img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/projects-map-v3.svg" width="100%" alt="MLKBLK-IT repository topology map v3" />
 </p>
 
 | Domain | Repositories |
