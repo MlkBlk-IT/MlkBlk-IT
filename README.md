@@ -1,20 +1,40 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v5.svg" width="100%" alt="MLKBLK - AI Systems Architect" />
+<img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v6.svg" width="100%" alt="MLKBLK — AI Systems Architect · Creator of ACT-AI" />
 
 <br/>
 
 **IT Student · AI Infrastructure & Security · Montréal, Canada**<br/>
-Self-taught. Local models, agent runtimes, MCP tooling, security labs. One 32 GB laptop, 0 GPU, `$0` budget.
+Self-taught. Local models, desktop AI tooling, MCP infrastructure, security labs. One 32 GB laptop, 0 GPU, `$0` budget.
 
 <p>
   <img src="https://img.shields.io/github/followers/MlkBlk-IT?style=for-the-badge&logo=github&label=Followers&labelColor=0b1f4d&color=4285f4" alt="Followers" />
-  <img src="https://img.shields.io/badge/Public_Repos-14-fbbc04?style=for-the-badge&logo=github&labelColor=0b1f4d" alt="14 public repos" />
+  <a href="https://github.com/MlkBlk-IT/ACT-AI/releases"><img src="https://img.shields.io/badge/ACT--AI-v3.0.0--preview-eab308?style=for-the-badge&logo=windows&logoColor=white&labelColor=0b1f4d" alt="ACT-AI Free Preview" /></a>
+  <img src="https://img.shields.io/badge/Public_Repos-15-fbbc04?style=for-the-badge&logo=github&labelColor=0b1f4d" alt="15 public repos" />
   <a href="https://github.com/MlkBlk-IT?tab=repositories"><img src="https://img.shields.io/badge/Open_to_Internships-34a853?style=for-the-badge&labelColor=0b1f4d" alt="Open to internships" /></a>
   <img src="https://img.shields.io/badge/CPU_Only_%C2%B7_0_GPU-ea4335?style=for-the-badge&labelColor=0b1f4d" alt="CPU-only, 0 GPU" />
 </p>
 
 </div>
+
+---
+
+## Just Shipped — ACT-AI `v3.0.0` Free Preview (Windows x64)
+
+<p align="center">
+  <a href="https://github.com/MlkBlk-IT/ACT-AI">
+    <img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/act-ai-announcement.svg" width="100%" alt="ACT-AI v3.0.0 Free Preview — Click to download" />
+  </a>
+</p>
+
+Running local AI today means jumping between 15 news tabs, Hugging Face, Ollama, LM Studio, VRAM calculators, and unverified weight files. I built **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI)** to collapse all of that into a single local-first Windows desktop app — **zero ads, zero cloud account, zero API keys required.**
+
+- **5-Point Daily AI Brief & Global Wire:** `140+` primary sources across 6 continents, local SQLite FTS5 index, 27 languages (including Tamazight `ber` / `ber-Latn`, opt-in translation).
+- **Unified Model Hub & Real Hardware Fit:** `5,890+` open-weights + cloud APIs compared against your actual RAM/VRAM/MoE limits, with direct multi-runtime downloads (`LM Studio`, `Ollama`, `Jan`, `llama.cpp`, `vLLM`, `Unsloth`).
+- **Supply-Chain Security (`Grade A–F`):** Flags unsafe pickle files (`.bin`/`.pt`/`.ckpt`), inspects Jinja `chat_template` payloads, checks SHA-256 digests, and encrypts optional tokens via Windows DPAPI.
+- **Native Local MCP Server (`ACT-AI.exe --mcp`):** Plug Claude Code, Cursor, Antigravity, or Codex straight into your local verified AI index without burning web-search credits.
+
+> **Try it now:** The **[30-Day Free Preview](https://github.com/MlkBlk-IT/ACT-AI/releases)** is live on GitHub Releases (native compiled Windows x64 binary, SHA-256 verified, zero telemetry). The **Full Edition** shown in the repo screenshots is in final hardening and not publicly released yet — **[download the preview](https://github.com/MlkBlk-IT/ACT-AI/releases)** and open an issue with your feedback.
 
 ---
 
@@ -29,7 +49,7 @@ I'm looking for an internship or apprenticeship in **AI infrastructure, agent sy
 <details>
 <summary><b>Version française</b></summary>
 
-Je m'appelle Malik Belkacemi, étudiant en informatique à l'EMICA (Montréal). Autodidacte en infrastructure IA et sécurité : modèles locaux, fine-tuning LoRA sur CPU, serveurs MCP, gouvernance d'agents et labs Active Directory. Tout est conçu, mesuré et vérifié sur un seul laptop 32 Go sans GPU, avec un budget de `0 $`.
+Je m'appelle Malik Belkacemi, étudiant en informatique à l'EMICA (Montréal). Autodidacte en infrastructure IA et sécurité : créateur d'**[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI)** (gestionnaire local de modèles IA, veille mondiale 140+ sources, audit supply-chain et serveur MCP natif), fine-tuning LoRA sur CPU, gouvernance d'agents et labs Active Directory. Tout est conçu, mesuré et vérifié sur un seul laptop 32 Go sans GPU, avec un budget de `0 $`.
 
 Je cherche un stage ou un apprentissage en **infrastructure IA, systèmes d'agents ou sécurité** où je peux livrer du concret rapidement.
 
@@ -43,6 +63,7 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 
 | System | Role | Measured Proof | Distribution |
 |---|---|---|---|
+| **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI)** | Local-first Windows desktop AI model manager, supply-chain security auditor (`A–F`), global AI wire & native MCP server (`--mcp`) | **140+** sources · **5,890+** open-weights · **17/17** tests · **0** telemetry · **~73 MB** RAM | Proprietary · [v3.0.0-preview](https://github.com/MlkBlk-IT/ACT-AI/releases) |
 | **[KYRX](https://github.com/MlkBlk-IT/kyrx)** | Content-addressed coordination plane for LLM agent fleets (handles over prose, deterministic reducers, hash-chained audit, WASM sandbox) | **96.1%** token reduction · **0.62 ms** p95 · **205** tests · `mypy --strict` 0 errors | MIT · [v0.4.0](https://github.com/MlkBlk-IT/kyrx/releases/tag/v0.4.0) |
 | **[IcyLoom](https://github.com/MlkBlk-IT/icy-loom)** | Fail-closed MCP tool gateway (single SQLite file, roles, approvals, drift detection, FTS5 codegraph indexer, optional L2 semantic cache) | **222** tools · **16** servers · **251** tests passed | [PyPI](https://pypi.org/project/icyloom/) · [v2.4.0](https://github.com/MlkBlk-IT/icy-loom/releases) |
 | **[Osiris](https://github.com/MlkBlk-IT/osiris)** | Cache-aware context engine & state governor (reference pruning, loop credit, honest `unverified` integrity, task orchestrator, tech-debt ledger) | **+71.48%** net savings @ 20k · **146** tests · `ruff` 0 errors | MIT · [v0.2.0](https://github.com/MlkBlk-IT/osiris/releases) |
@@ -50,6 +71,7 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 | **[hermes-environment](https://github.com/MlkBlk-IT/hermes-environment)** | Live, empirically verified technical record of my daily CPU-only Hermes Agent (`v0.23.5`) runtime | **584** sessions · **838.9M** tokens · **84** fallback routes · **8/78** MCP active | CC-BY-4.0 / MIT |
 
 <p align="center">
+  <a href="https://github.com/MlkBlk-IT/ACT-AI/releases"><img src="https://img.shields.io/badge/ACT--AI-v3.0.0--preview-eab308?style=flat-square&labelColor=0b1f4d" alt="ACT-AI release" /></a>
   <a href="https://github.com/MlkBlk-IT/kyrx/releases"><img src="https://img.shields.io/github/v/release/MlkBlk-IT/kyrx?style=flat-square&label=KYRX&labelColor=0b1f4d&color=4285f4" alt="KYRX release" /></a>
   <a href="https://github.com/MlkBlk-IT/icy-loom/releases"><img src="https://img.shields.io/github/v/release/MlkBlk-IT/icy-loom?style=flat-square&label=IcyLoom&labelColor=0b1f4d&color=4285f4" alt="IcyLoom release" /></a>
   <a href="https://github.com/MlkBlk-IT/osiris/releases"><img src="https://img.shields.io/github/v/release/MlkBlk-IT/osiris?style=flat-square&label=Osiris&labelColor=0b1f4d&color=4285f4" alt="Osiris release" /></a>
@@ -63,13 +85,13 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 ## Ecosystem Map
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/projects-map-v1.svg" width="100%" alt="MLKBLK-IT repository topology map" />
+  <img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/projects-map-v2.svg" width="100%" alt="MLKBLK-IT repository topology map v2" />
 </p>
 
 | Domain | Repositories |
 |---|---|
-| **MCP & Agent Infrastructure** | [icy-loom](https://github.com/MlkBlk-IT/icy-loom) · [osiris](https://github.com/MlkBlk-IT/osiris) · [kyrx](https://github.com/MlkBlk-IT/kyrx) · [mcp-loom-mcp](https://github.com/MlkBlk-IT/mcp-loom-mcp) · [Mcp-QadGraph](https://github.com/MlkBlk-IT/Mcp-QadGraph) |
-| **Frameworks & Native Tools** | [icycache](https://github.com/MlkBlk-IT/icycache) · [smart-ram-booster](https://github.com/MlkBlk-IT/smart-ram-booster) |
+| **Products & Native Apps** | **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI)** · [icycache](https://github.com/MlkBlk-IT/icycache) · [smart-ram-booster](https://github.com/MlkBlk-IT/smart-ram-booster) |
+| **MCP & Agent Infrastructure** | [kyrx](https://github.com/MlkBlk-IT/kyrx) · [icy-loom](https://github.com/MlkBlk-IT/icy-loom) · [osiris](https://github.com/MlkBlk-IT/osiris) · [mcp-loom-mcp](https://github.com/MlkBlk-IT/mcp-loom-mcp) · [Mcp-QadGraph](https://github.com/MlkBlk-IT/Mcp-QadGraph) |
 | **Security & AI Labs** | [Lab-SRV1](https://github.com/MlkBlk-IT/Lab-SRV1) · [Redmi-Note-10-HomeLab](https://github.com/MlkBlk-IT/Redmi-Note-10-HomeLab) · [LoFT](https://github.com/MlkBlk-IT/LoFT) · [OpenClaw](https://github.com/MlkBlk-IT/OpenClaw) |
 | **Runtime Documentation** | [hermes-environment](https://github.com/MlkBlk-IT/hermes-environment) |
 
@@ -77,6 +99,7 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 
 ## Recent Engineering Log
 
+- **2026-12-02** · **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI)**: published `v3.0.0-preview` (30-day Windows x64 Free Preview binary compiled with Nuitka native C core + sealed in-memory frontend, `SHA-256` verified, read-only `ACT-AI.exe --mcp`, `140+` global feeds, hardware-aware model hub, supply-chain `A–F` trust scoring).
 - **2026-12-02** · **[hermes-environment](https://github.com/MlkBlk-IT/hermes-environment)**: upgraded live runtime record to Hermes `v0.23.5` (`config.yaml` v54, 4,734 lines). Retired external proxy/context middleware in favor of native `prompt_caching` (`1h`), `micro_compact`, and `84` fallback routes; pruned active MCP footprint (`78 → 8` active); expanded cron to `11` jobs (`584` sessions, `838.9M` tokens). [`308f645`](https://github.com/MlkBlk-IT/hermes-environment/commit/308f645)
 - **2026-11-30** · **[KYRX](https://github.com/MlkBlk-IT/kyrx)**: executed `doom.wasm` inside the WASM sandbox under real fuel/memory quotas ([`46fba47`](https://github.com/MlkBlk-IT/kyrx/commit/46fba47)), verified the `D13` dependency floor ([`f2f4bf3`](https://github.com/MlkBlk-IT/kyrx/commit/f2f4bf3)), and added CLI + router tests with injected `httpx` transport ([`90cbba0`](https://github.com/MlkBlk-IT/kyrx/commit/90cbba0)).
 - **2026-11-29** · **CI & Measurements**: fixed `38` `ruff` errors to `0` in [Osiris](https://github.com/MlkBlk-IT/osiris/commit/1a6fcd7) (`146` tests passing), re-measured [IcyLoom](https://github.com/MlkBlk-IT/icy-loom/commit/c397d1a) at `222` tools / `16` servers / `251` passed, and fixed conditional npm publish steps in [IcyCache](https://github.com/MlkBlk-IT/icycache/commit/5620dc6).
@@ -103,10 +126,10 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 
 | Area | Tools & Focus |
 |---|---|
-| **Languages** | Python (stdlib-first, `curl_cffi`, FastAPI, SQLite/FTS5), C# (Win32 `psapi`/`ntdll`), PowerShell 7, TypeScript/JS, Bash, Kotlin |
-| **AI & Agents** | MCP server architecture, context compression, prompt caching, semantic search (Qdrant + Qwen3 embeddings), CPU-only LoRA fine-tuning (PyTorch/PEFT), multi-provider fallback routing |
-| **Security & Infra** | Active Directory, Windows Server 2025, Hyper-V, firewall hardening, detection engineering, Linux/WSL2, secret scanning & supply-chain hygiene |
-| **Delivery** | PyPI & npm packaging, GitHub Actions CI matrices, reproducible benchmarks, strict typing (`mypy --strict`, `ruff`) |
+| **Languages** | Python (stdlib-first, `curl_cffi`, FastAPI, SQLite/FTS5, Nuitka native C), C# (Win32 `psapi`/`ntdll`), PowerShell 7, TypeScript/JS, Bash, Kotlin |
+| **AI & Agents** | Desktop local-AI systems (`ACT-AI`), MCP server architecture, context compression, prompt caching, semantic search (Qdrant + Qwen3 embeddings), CPU-only LoRA fine-tuning (PyTorch/PEFT), multi-provider fallback routing |
+| **Security & Infra** | AI supply-chain auditing (pickle/Jinja/SHA-256), DPAPI secret protection, Active Directory, Windows Server 2025, Hyper-V, firewall hardening, detection engineering, Linux/WSL2 |
+| **Delivery** | Native x64 binaries (Nuitka), PyPI & npm packaging, GitHub Actions CI matrices, reproducible benchmarks, strict typing (`mypy --strict`, `ruff`) |
 
 ---
 
@@ -132,7 +155,7 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 ## Contact
 
 Montréal, QC · French & English · Open to internships and apprenticeships in AI systems, infrastructure, or security.  
-Fastest way to reach me: open an issue or discussion on any repository.
+Fastest way to reach me: open an issue or discussion on **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI/issues)** or any repository.
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=MlkBlk-IT&style=flat-square&color=4285f4&label=Profile+Views&labelColor=0b1f4d" alt="Profile views" /><br/>

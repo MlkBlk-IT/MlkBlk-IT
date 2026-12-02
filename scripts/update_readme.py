@@ -1,6 +1,6 @@
 import json, os, re, urllib.request
 USER = "MlkBlk-IT"
-REPOS = ["osiris", "icy-loom", "icycache", "mcp-loom-mcp"]
+REPOS = ["ACT-AI", "kyrx", "osiris", "icy-loom", "icycache", "mcp-loom-mcp"]
 H = {"User-Agent": "profile-bot", "Accept": "application/vnd.github+json"}
 if os.environ.get("GITHUB_TOKEN"):
     H["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
