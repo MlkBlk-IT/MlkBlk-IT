@@ -1,0 +1,32 @@
+name: Update GitHub Metrics SVG
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
+
+      - name: Generate live github-metrics.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: MlkBlk-IT
+        run: python3 scripts/generate_metrics.py
+
+      - name: Commit updated SVG if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet assets/github-metrics.svg; then
+            git add assets/github-metrics.svg
+            git commit -m "chore(metrics): refresh live GitHub telemetry SVG"
+            git push
+          fi

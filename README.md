@@ -165,20 +165,9 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 
 ## GitHub Activity
 
-<table>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MlkBlk-IT&theme=tokyonight" width="100%" alt="Profile contributions and activity" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MlkBlk-IT&theme=tokyonight" width="100%" alt="GitHub stats" /></td>
-    <td width="50%" align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MlkBlk-IT&theme=tokyonight" width="100%" alt="Most commit language" /></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=MlkBlk-IT&theme=tokyonight&hide_border=true" width="100%" alt="Contribution streak" /></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/github-metrics.svg" width="100%" alt="MlkBlk-IT Live GitHub Telemetry (auto-updated every 6h via GitHub Actions)" />
+</p>
 
 ---
 
