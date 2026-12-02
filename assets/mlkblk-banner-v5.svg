@@ -1,54 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 360" width="1400" height="360" role="img" aria-labelledby="t d">
   <title id="t">MLKBLK</title>
-  <desc id="d">AI Systems Architect · Full-stack AI · MLKBLK — animated executive systems banner</desc>
+  <desc id="d">AI Systems Architect · Full-stack AI · MLKBLK</desc>
   <defs>
     <style>
-      .orb1 { animation: drift1 11s ease-in-out infinite; transform-origin: 1180px 40px; }
-      .orb2 { animation: drift2 13s ease-in-out infinite; transform-origin: 1290px 330px; }
-      .orb3 { animation: drift1 15s ease-in-out infinite reverse; transform-origin: 960px 360px; }
-      .orb4 { animation: drift2 9s ease-in-out infinite; transform-origin: 1330px 120px; }
-      .flow1 { stroke-dasharray: 46 390; animation: flowA 4.2s linear infinite; }
-      .flow2 { stroke-dasharray: 42 420; animation: flowB 5.1s linear infinite; }
-      .flow3 { stroke-dasharray: 36 320; animation: flowC 3.8s linear infinite; }
-      .ring1 { animation: radar 3.4s ease-out infinite; transform-origin: 1010px 215px; }
-      .ring2 { animation: radar 3.4s ease-out 0.85s infinite; transform-origin: 1140px 118px; }
-      .ring3 { animation: radar 3.4s ease-out 1.7s infinite; transform-origin: 1252px 220px; }
-      .ring4 { animation: radar 3.4s ease-out 2.55s infinite; transform-origin: 1318px 96px; }
-      .live-dot { animation: livePulse 2.4s ease-in-out infinite; transform-origin: 115px 69px; }
-      .sheen { animation: sweep 7.5s cubic-bezier(.4,0,.2,1) infinite; }
-      .spec-glow { animation: specSlide 6s ease-in-out infinite; }
+      .orb1 { animation: drift1 12s ease-in-out infinite; transform-origin: 1180px 40px; }
+      .orb2 { animation: drift2 14s ease-in-out infinite; transform-origin: 1290px 330px; }
+      .orb3 { animation: drift1 16s ease-in-out infinite reverse; transform-origin: 960px 360px; }
+      .orb4 { animation: drift2 10s ease-in-out infinite; transform-origin: 1330px 120px; }
+      .flow1 { stroke-dasharray: 44 396; animation: flowA 4.4s linear infinite; }
+      .flow2 { stroke-dasharray: 40 424; animation: flowB 5.2s linear infinite; }
+      .flow3 { stroke-dasharray: 34 326; animation: flowC 3.9s linear infinite; }
+      .ring1 { animation: radar 3.6s ease-out infinite; transform-origin: 1010px 215px; }
+      .ring2 { animation: radar 3.6s ease-out 0.9s infinite; transform-origin: 1140px 118px; }
+      .ring3 { animation: radar 3.6s ease-out 1.8s infinite; transform-origin: 1252px 220px; }
+      .ring4 { animation: radar 3.6s ease-out 2.7s infinite; transform-origin: 1318px 96px; }
+      .live-dot { animation: livePulse 2.6s ease-in-out infinite; transform-origin: 116px 69px; }
+      .sheen { animation: sweep 9s cubic-bezier(.4,0,.2,1) infinite; }
       @keyframes drift1 {
-        0%, 100% { transform: translate(0px, 0px) scale(1); opacity: .38; }
-        50% { transform: translate(-14px, 10px) scale(1.08); opacity: .50; }
+        0%, 100% { transform: translate(0px, 0px) scale(1); opacity: .36; }
+        50% { transform: translate(-12px, 8px) scale(1.06); opacity: .46; }
       }
       @keyframes drift2 {
-        0%, 100% { transform: translate(0px, 0px) scale(1); opacity: .28; }
-        50% { transform: translate(12px, -12px) scale(1.10); opacity: .40; }
+        0%, 100% { transform: translate(0px, 0px) scale(1); opacity: .26; }
+        50% { transform: translate(10px, -10px) scale(1.08); opacity: .36; }
       }
-      @keyframes flowA { from { stroke-dashoffset: 436; } to { stroke-dashoffset: 0; } }
-      @keyframes flowB { from { stroke-dashoffset: 462; } to { stroke-dashoffset: 0; } }
-      @keyframes flowC { from { stroke-dashoffset: 356; } to { stroke-dashoffset: 0; } }
+      @keyframes flowA { from { stroke-dashoffset: 440; } to { stroke-dashoffset: 0; } }
+      @keyframes flowB { from { stroke-dashoffset: 464; } to { stroke-dashoffset: 0; } }
+      @keyframes flowC { from { stroke-dashoffset: 360; } to { stroke-dashoffset: 0; } }
       @keyframes radar {
-        0% { transform: scale(1); opacity: .75; }
-        100% { transform: scale(2.45); opacity: 0; }
+        0% { transform: scale(1); opacity: .65; }
+        100% { transform: scale(2.35); opacity: 0; }
       }
       @keyframes livePulse {
         0%, 100% { opacity: 1; transform: scale(1); }
-        50% { opacity: .45; transform: scale(.82); }
+        50% { opacity: .42; transform: scale(.82); }
       }
       @keyframes sweep {
-        0%, 62% { transform: translateX(-260px); opacity: 0; }
-        72% { opacity: .22; }
-        92% { transform: translateX(1660px); opacity: 0; }
+        0%, 68% { transform: translateX(-260px); opacity: 0; }
+        78% { opacity: .14; }
+        95% { transform: translateX(1660px); opacity: 0; }
         100% { transform: translateX(1660px); opacity: 0; }
-      }
-      @keyframes specSlide {
-        0%, 100% { opacity: .88; }
-        50% { opacity: 1; }
       }
       @media (prefers-reduced-motion: reduce) {
         .orb1, .orb2, .orb3, .orb4, .flow1, .flow2, .flow3,
-        .ring1, .ring2, .ring3, .ring4, .live-dot, .sheen, .spec-glow {
+        .ring1, .ring2, .ring3, .ring4, .live-dot, .sheen {
           animation: none !important;
         }
       }
@@ -70,12 +65,12 @@
     </linearGradient>
 
     <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity=".14"/>
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".12"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity=".04"/>
     </linearGradient>
 
     <linearGradient id="glassEdge" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity=".34"/>
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".32"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity=".10"/>
     </linearGradient>
 
@@ -86,17 +81,17 @@
 
     <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".45"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
 
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1" fill="#ffffff" fill-opacity=".14"/>
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#ffffff" fill-opacity=".14"/>
     </pattern>
 
     <radialGradient id="gridMaskGrad" cx="72%" cy="48%" r="58%">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
-      <stop offset=".65" stop-color="#ffffff" stop-opacity=".45"/>
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
+      <stop offset=".65" stop-color="#ffffff" stop-opacity=".40"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
 
@@ -107,55 +102,42 @@
     <filter id="b" x="-60%" y="-60%" width="220%" height="220%">
       <feGaussianBlur stdDeviation="46"/>
     </filter>
-
-    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="4" result="g"/>
-      <feMerge>
-        <feMergeNode in="g"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
 
   <g clip-path="url(#k)">
-    <!-- Deep navy executive canvas -->
     <rect width="1400" height="360" fill="url(#bg)"/>
-
-    <!-- Precision 2027 engineering dot-matrix grid -->
     <rect width="1400" height="360" fill="url(#grid)" mask="url(#gridMask)"/>
 
-    <!-- Living ambient mesh orbs -->
-    <circle class="orb1" cx="1180" cy="40" r="175" fill="#4285f4" opacity=".38" filter="url(#b)"/>
-    <circle class="orb2" cx="1290" cy="330" r="155" fill="#34a853" opacity=".30" filter="url(#b)"/>
-    <circle class="orb3" cx="960" cy="360" r="135" fill="#fbbc04" opacity=".22" filter="url(#b)"/>
-    <circle class="orb4" cx="1330" cy="120" r="95" fill="#ea4335" opacity=".22" filter="url(#b)"/>
+    <circle class="orb1" cx="1180" cy="40" r="175" fill="#4285f4" opacity=".36" filter="url(#b)"/>
+    <circle class="orb2" cx="1290" cy="330" r="155" fill="#34a853" opacity=".28" filter="url(#b)"/>
+    <circle class="orb3" cx="960" cy="360" r="135" fill="#fbbc04" opacity=".20" filter="url(#b)"/>
+    <circle class="orb4" cx="1330" cy="120" r="95" fill="#ea4335" opacity=".20" filter="url(#b)"/>
 
-    <!-- Subtle top hairline specular reflection -->
-    <rect x="0" y="0" width="1400" height="1.5" fill="#ffffff" fill-opacity=".22"/>
+    <rect x="0" y="0" width="1400" height="1.5" fill="#ffffff" fill-opacity=".20"/>
 
     <!-- Topology base rails -->
     <g fill="none" stroke-linecap="round">
-      <path d="M930 290 C1010 90 1180 80 1290 210" stroke="#4285f4" stroke-width="2.5" opacity=".40"/>
-      <path d="M990 320 C1100 150 1220 150 1340 260" stroke="#34a853" stroke-width="2" opacity=".40"/>
-      <path d="M1070 70 C1110 190 1250 215 1320 95" stroke="#fbbc04" stroke-width="2" opacity=".40"/>
+      <path d="M930 290 C1010 90 1180 80 1290 210" stroke="#4285f4" stroke-width="2.2" opacity=".36"/>
+      <path d="M990 320 C1100 150 1220 150 1340 260" stroke="#34a853" stroke-width="2" opacity=".36"/>
+      <path d="M1070 70 C1110 190 1250 215 1320 95" stroke="#fbbc04" stroke-width="2" opacity=".36"/>
     </g>
 
-    <!-- Live animated signal packets along topology rails -->
-    <g fill="none" stroke-linecap="round" filter="url(#glow)">
-      <path class="flow1" d="M930 290 C1010 90 1180 80 1290 210" stroke="#4285f4" stroke-width="3.2"/>
-      <path class="flow2" d="M990 320 C1100 150 1220 150 1340 260" stroke="#34a853" stroke-width="2.8"/>
-      <path class="flow3" d="M1070 70 C1110 190 1250 215 1320 95" stroke="#fbbc04" stroke-width="2.8"/>
+    <!-- Crisp animated signal pulses -->
+    <g fill="none" stroke-linecap="round">
+      <path class="flow1" d="M930 290 C1010 90 1180 80 1290 210" stroke="#4285f4" stroke-width="3"/>
+      <path class="flow2" d="M990 320 C1100 150 1220 150 1340 260" stroke="#34a853" stroke-width="2.6"/>
+      <path class="flow3" d="M1070 70 C1110 190 1250 215 1320 95" stroke="#fbbc04" stroke-width="2.6"/>
     </g>
 
-    <!-- Radar pulse rings on topology nodes -->
-    <g fill="none" stroke-width="1.5">
+    <!-- Radar pulse rings -->
+    <g fill="none" stroke-width="1.4">
       <circle class="ring1" cx="1010" cy="215" r="11" stroke="#4285f4"/>
       <circle class="ring2" cx="1140" cy="118" r="11" stroke="#fbbc04"/>
       <circle class="ring3" cx="1252" cy="220" r="11" stroke="#34a853"/>
       <circle class="ring4" cx="1318" cy="96" r="11" stroke="#ea4335"/>
     </g>
 
-    <!-- Crisp glassmorphic topology nodes -->
+    <!-- Crisp topology nodes -->
     <g>
       <circle cx="1010" cy="215" r="11" fill="#0b1f4d" stroke="#ffffff" stroke-opacity=".82" stroke-width="2"/>
       <circle cx="1010" cy="215" r="4" fill="#4285f4"/>
@@ -167,43 +149,42 @@
       <circle cx="1318" cy="96" r="4" fill="#ea4335"/>
     </g>
 
-    <!-- Subtle liquid-glass diagonal specular sweep -->
-    <polygon class="sheen" points="0,0 130,0 40,360 -90,360" fill="url(#sheenGrad)"/>
-
-    <!-- Signature 4-color bottom spectrum bar -->
-    <rect class="spec-glow" y="350" width="1400" height="10" fill="url(#sp)"/>
+    <polygon class="sheen" points="0,0 120,0 30,360 -90,360" fill="url(#sheenGrad)"/>
+    <rect y="350" width="1400" height="10" fill="url(#sp)"/>
   </g>
 
-  <!-- Precision glass frame border -->
-  <rect x="1" y="1" width="1398" height="358" rx="35" fill="none" stroke="url(#glassEdge)" stroke-width="1.75"/>
+  <rect x="1" y="1" width="1398" height="358" rx="35" fill="none" stroke="url(#glassEdge)" stroke-width="1.6"/>
 
-  <!-- Typography & glassmorphic pills -->
   <g font-family="Inter,'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,Arial,sans-serif">
-    <!-- Top-left MLKBLK pill with live green status pulse -->
-    <rect x="96" y="52" width="144" height="34" rx="17" fill="url(#glass)" stroke="url(#glassEdge)" stroke-width="1.2"/>
-    <circle class="live-dot" cx="115" cy="69" r="4.5" fill="#34a853" filter="url(#glow)"/>
+    <!-- Top-left pill -->
+    <rect x="96" y="52" width="140" height="34" rx="17" fill="url(#glass)" stroke="url(#glassEdge)" stroke-width="1.2"/>
+    <circle cx="116" cy="69" r="7.5" fill="#34a853" fill-opacity=".22"/>
+    <circle class="live-dot" cx="116" cy="69" r="4.2" fill="#34a853"/>
     <text x="174" y="75" font-size="16" font-weight="700" letter-spacing="3" text-anchor="middle" fill="#ffffff">MLKBLK</text>
 
     <!-- Display Wordmark -->
     <text x="92" y="176" font-size="96" font-weight="800" letter-spacing="-2.5" fill="url(#wordmark)">MLKBLK</text>
 
     <!-- Subtitle -->
-    <text x="96" y="224" font-size="26" font-weight="500" letter-spacing="-0.2" fill="#c9d8f5">AI Systems Architect · Full-stack AI</text>
+    <text x="96" y="222" font-size="25" font-weight="500" fill="#c9d8f5">AI Systems Architect · Full-stack AI</text>
 
-    <!-- Capability Pills (2027 Liquid-Glass) -->
-    <rect x="96" y="262" width="142" height="42" rx="21" fill="url(#glass)" stroke="url(#glassEdge)" stroke-width="1.2"/>
-    <circle cx="118" cy="283" r="5.5" fill="#4285f4" filter="url(#glow)"/>
-    <text x="136" y="289" font-size="18" font-weight="600" fill="#eaf1ff">Local AI</text>
+    <!-- Capability Pills (generously sized, zero overflow) -->
+    <rect x="96" y="258" width="136" height="42" rx="21" fill="url(#glass)" stroke="url(#glassEdge)" stroke-width="1.2"/>
+    <circle cx="118" cy="279" r="8" fill="#4285f4" fill-opacity=".20"/>
+    <circle cx="118" cy="279" r="5" fill="#4285f4"/>
+    <text x="136" y="285" font-size="17" font-weight="600" fill="#eaf1ff">Local AI</text>
 
-    <rect x="256" y="262" width="166" height="42" rx="21" fill="url(#glass)" stroke="url(#glassEdge)" stroke-width="1.2"/>
-    <circle cx="278" cy="283" r="5.5" fill="#ea4335" filter="url(#glow)"/>
-    <text x="296" y="289" font-size="18" font-weight="600" fill="#eaf1ff">Fine-tuning</text>
+    <rect x="248" y="258" width="166" height="42" rx="21" fill="url(#glass)" stroke="url(#glassEdge)" stroke-width="1.2"/>
+    <circle cx="270" cy="279" r="8" fill="#ea4335" fill-opacity=".20"/>
+    <circle cx="270" cy="279" r="5" fill="#ea4335"/>
+    <text x="288" y="285" font-size="17" font-weight="600" fill="#eaf1ff">Fine-tuning</text>
 
-    <rect x="440" y="262" width="256" height="42" rx="21" fill="url(#glass)" stroke="url(#glassEdge)" stroke-width="1.2"/>
-    <circle cx="462" cy="283" r="5.5" fill="#34a853" filter="url(#glow)"/>
-    <text x="480" y="289" font-size="18" font-weight="600" fill="#eaf1ff">Agent governance · CPU-only</text>
+    <rect x="430" y="258" width="318" height="42" rx="21" fill="url(#glass)" stroke="url(#glassEdge)" stroke-width="1.2"/>
+    <circle cx="452" cy="279" r="8" fill="#34a853" fill-opacity=".20"/>
+    <circle cx="452" cy="279" r="5" fill="#34a853"/>
+    <text x="470" y="285" font-size="17" font-weight="600" fill="#eaf1ff">Agent governance · CPU-only</text>
 
     <!-- Footer signature -->
-    <text x="96" y="334" font-size="14" font-weight="600" letter-spacing="2.2" fill="#8fa8d8">MALIK BELKACEMI · MLKBLK-IT · MONTRÉAL</text>
+    <text x="96" y="332" font-size="14" font-weight="600" letter-spacing="2.2" fill="#8fa8d8">MALIK BELKACEMI · MLKBLK-IT · MONTRÉAL</text>
   </g>
 </svg>
