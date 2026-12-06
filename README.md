@@ -102,11 +102,14 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 
 <p align="center">
   <a href="https://github.com/MlkBlk-IT/ACT-AI/releases"><img src="https://img.shields.io/badge/ACT--AI-v3.0.0--preview-eab308?style=flat-square&labelColor=0b1f4d" alt="ACT-AI release" /></a>
+  <a href="https://github.com/MlkBlk-IT/ACT-AI/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/ACT-AI/total?style=flat-square&label=ACT-AI+DL&labelColor=0b1f4d&color=34a853" alt="ACT-AI downloads" /></a>
   <a href="https://github.com/MlkBlk-IT/aurora-android"><img src="https://img.shields.io/badge/Aurora-v1.4.0--preview-6be04b?style=flat-square&labelColor=0b1f4d" alt="Aurora preview" /></a>
   <a href="https://github.com/MlkBlk-IT/kyrx/releases"><img src="https://img.shields.io/github/v/release/MlkBlk-IT/kyrx?style=flat-square&label=KYRX&labelColor=0b1f4d&color=4285f4" alt="KYRX release" /></a>
   <a href="https://github.com/MlkBlk-IT/icy-loom/releases"><img src="https://img.shields.io/github/v/release/MlkBlk-IT/icy-loom?style=flat-square&label=IcyLoom&labelColor=0b1f4d&color=4285f4" alt="IcyLoom release" /></a>
+  <a href="https://github.com/MlkBlk-IT/icy-loom/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/icy-loom/total?style=flat-square&label=DL&labelColor=0b1f4d&color=34a853" alt="IcyLoom downloads" /></a>
   <a href="https://github.com/MlkBlk-IT/osiris/releases"><img src="https://img.shields.io/github/v/release/MlkBlk-IT/osiris?style=flat-square&label=Osiris&labelColor=0b1f4d&color=4285f4" alt="Osiris release" /></a>
   <a href="https://github.com/MlkBlk-IT/icycache/releases"><img src="https://img.shields.io/github/v/release/MlkBlk-IT/icycache?style=flat-square&label=IcyCache&labelColor=0b1f4d&color=4285f4" alt="IcyCache release" /></a>
+  <a href="https://github.com/MlkBlk-IT/icycache/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/icycache/total?style=flat-square&label=DL&labelColor=0b1f4d&color=34a853" alt="IcyCache downloads" /></a>
   <a href="https://pypi.org/project/icyloom/"><img src="https://img.shields.io/pypi/v/icyloom?style=flat-square&logo=pypi&logoColor=white&label=PyPI&labelColor=0b1f4d&color=fbbc04" alt="icyloom on PyPI" /></a>
   <a href="https://www.npmjs.com/package/icyloom"><img src="https://img.shields.io/npm/v/icyloom?style=flat-square&logo=npm&logoColor=white&label=npm&labelColor=0b1f4d&color=ea4335" alt="icyloom on npm" /></a>
 </p>
