@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 360" width="1400" height="360" role="img" aria-labelledby="t d">
+  <title id="t">MLKBLK — AI Systems Architect</title>
+  <desc id="d">AI Systems Architect · Local AI, Mobile Agents, Windows Tooling &amp; Security · ACT-AI, Aurora, Smart RAM Booster &amp; Hermes</desc>
+  <defs>
+    <style>
+      .orb1 { animation: drift1 12s ease-in-out infinite; transform-origin: 1180px 40px; }
+      .orb2 { animation: drift2 14s ease-in-out infinite; transform-origin: 1290px 330px; }
+      .orb3 { animation: drift1 16s ease-in-out infinite reverse; transform-origin: 960px 360px; }
+      .orb4 { animation: drift2 10s ease-in-out infinite; transform-origin: 1330px 120px; }
+      .flow1 { stroke-dasharray: 44 396; animation: flowA 4.4s linear infinite; }
+      .flow2 { stroke-dasharray: 40 424; animation: flowB 5.2s linear infinite; }
+      .flow3 { stroke-dasharray: 34 326; animation: flowC 3.9s linear infinite; }
+      .ring1 { animation: radar 3.6s ease-out infinite; transform-origin: 1010px 215px; }
+      .ring2 { animation: radar 3.6s ease-out 0.9s infinite; transform-origin: 1140px 118px; }
+      .ring3 { animation: radar 3.6s ease-out 1.8s infinite; transform-origin: 1252px 220px; }
+      .ring4 { animation: radar 3.6s ease-out 2.7s infinite; transform-origin: 1318px 96px; }
+      .live-dot { animation: livePulse 2.6s ease-in-out infinite; transform-origin: 116px 69px; }
+      .gold-dot { animation: livePulse 2.2s ease-in-out infinite; transform-origin: 966px 69px; }
+      .sheen { animation: sweep 9s cubic-bezier(.4,0,.2,1) infinite; }
+      @keyframes drift1 {
+        0%, 100% { transform: translate(0px, 0px) scale(1); opacity: .36; }
+        50% { transform: translate(-12px, 8px) scale(1.06); opacity: .46; }
+      }
+      @keyframes drift2 {
+        0%, 100% { transform: translate(0px, 0px) scale(1); opacity: .26; }
+        50% { transform: translate(10px, -10px) scale(1.08); opacity: .36; }
+      }
+      @keyframes flowA { from { stroke-dashoffset: 440; } to { stroke-dashoffset: 0; } }
+      @keyframes flowB { from { stroke-dashoffset: 464; } to { stroke-dashoffset: 0; } }
+      @keyframes flowC { from { stroke-dashoffset: 360; } to { stroke-dashoffset: 0; } }
+      @keyframes radar {
+        0% { transform: scale(1); opacity: .65; }
+        100% { transform: scale(2.35); opacity: 0; }
+      }
+      @keyframes livePulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: .42; transform: scale(.82); }
+      }
+      @keyframes sweep {
+        0%, 68% { transform: translateX(-260px); opacity: 0; }
+        78% { opacity: .14; }
+        95% { transform: translateX(1660px); opacity: 0; }
+        100% { transform: translateX(1660px); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .orb1, .orb2, .orb3, .orb4, .flow1, .flow2, .flow3,
+        .ring1, .ring2, .ring3, .ring4, .live-dot, .gold-dot, .sheen {
+          animation: none !important;
+        }
+      }
+    </style>
+
+    <clipPath id="k"><rect width="1400" height="360" rx="36"/></clipPath>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f4d"/>
+      <stop offset=".55" stop-color="#0f2a63"/>
+      <stop offset="1" stop-color="#143a82"/>
+    </linearGradient>
+
+    <linearGradient id="sp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4285f4"/>
+      <stop offset=".33" stop-color="#ea4335"/>
+      <stop offset=".66" stop-color="#fbbc04"/>
+      <stop offset="1" stop-color="#34a853"/>
+    </linearGradient>
+
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".04"/>
+    </linearGradient>
+
+    <linearGradient id="glassEdge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".10"/>
+    </linearGradient>
+
+    <linearGradient id="wordmark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dbe8ff"/>
+    </linearGradient>
+
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#ffffff" fill-opacity=".14"/>
+    </pattern>
+
+    <radialGradient id="gridMaskGrad" cx="72%" cy="48%" r="58%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
+      <stop offset=".65" stop-color="#ffffff" stop-opacity=".40"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+
+    <mask id="gridMask">
+      <rect width="1400" height="360" fill="url(#gridMaskGrad)"/>
+    </mask>
+
+    <filter id="b" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="46"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#k)">
+    <rect width="1400" height="360" fill="url(#bg)"/>
+    <rect width="1400" height="360" fill="url(#grid)" mask="url(#gridMask)"/>
+
+    <circle class="orb1" cx="1180" cy="40" r="175" fill="#4285f4" opacity=".36" filter="url(#b)"/>
+    <circle class="orb2" cx="1290" cy="330" r="155" fill="#34a853" opacity=".28" filter="url(#b)"/>
+    <circle class="orb3" cx="960" cy="360" r="135" fill="#fbbc04" opacity=".22" filter="url(#b)"/>
+    <circle class="orb4" cx="1330" cy="120" r="95" fill="#ea4335" opacity=".20" filter="url(#b)"/>
+
+    <rect x="0" y="0" width="1400" height="1.5" fill="#ffffff" fill-opacity=".20"/>
+
+    <g fill="none" stroke-linecap="round">
+      <path d="M930 290 C1010 90 1180 80 1290 210" stroke="#4285f4" stroke-width="2.2" opacity=".36"/>
+      <path d="M990 320 C1100 150 1220 150 1340 260" stroke="#34a853" stroke-width="2" opacity=".36"/>
+      <path d="M1070 70 C1110 190 1250 215 1320 95" stroke="#fbbc04" stroke-width="2" opacity=".36"/>
+      <path class="flow1" d="M930 290 C1010 90 1180 80 1290 210" stroke="#4285f4" stroke-width="3"/>
+      <path class="flow2" d="M990 320 C1100 150 1220 150 1340 260" stroke="#34a853" stroke-width="2.6"/>
+      <path class="flow3" d="M1070 70 C1110 190 1250 215 1320 95" stroke="#fbbc04" stroke-width="2.6"/>
+    </g>
+
+    <g fill="none" stroke-width="1.4">
+      <circle class="ring1" cx="1010" cy="215" r="11" stroke="#4285f4"/>
+      <circle class="ring2" cx="1140" cy="118" r="11" stroke="#fbbc04"/>
+      <circle class="ring3" cx="1252" cy="220" r="11" stroke="#34a853"/>
+      <circle class="ring4" cx="1318" cy="96" r="11" stroke="#ea4335"/>
+    </g>
+
+    <g>
+      <circle cx="1010" cy="215" r="11" fill="#0b1f4d" stroke="#ffffff" stroke-opacity=".82" stroke-width="2"/>
+      <circle cx="1010" cy="215" r="4" fill="#4285f4"/>
+      <circle cx="1140" cy="118" r="11" fill="#0b1f4d" stroke="#ffffff" stroke-opacity=".82" stroke-width="2"/>
+      <circle cx="1140" cy="118" r="4" fill="#fbbc04"/>
+      <circle cx="1252" cy="220" r="11" fill="#0b1f4d" stroke="#ffffff" stroke-opacity=".82" stroke-width="2"/>
+      <circle cx="1252" cy="220" r="4" fill="#34a853"/>
+      <circle cx="1318" cy="96" r="11" fill="#0b1f4d" stroke="#ffffff" stroke-opacity=".82" stroke-width="2"/>
+      <circle cx="1318" cy="96" r="4" fill="#ea4335"/>
+    </g>
+
+    <polygon class="sheen" points="0,0 120,0 30,360 -90,360" fill="url(#sheenGrad)"/>
+    <rect y="350" width="1400" height="10" fill="url(#sp)"/>
+  </g>
+
+  <rect x="1" y="1" width="1398" height="358" rx="35" fill="none" stroke="url(#glassEdge)" stroke-width="1.6"/>
+
+  <g font-family="Inter,'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,Arial,sans-serif">
+    <!-- Top-left pill -->
+    <rect x="96" y="52" width="244" height="34" rx="17" fill="url(#glass)" stroke="url(#glassEdge)" stroke-width="1.2"/>
+    <circle cx="116" cy="69" r="7.5" fill="#34a853" fill-opacity=".22"/>
+    <circle class="live-dot" cx="116" cy="69" r="4.2" fill="#34a853"/>
+    <text x="134" y="75" font-size="14" font-weight="700" letter-spacing="2.2" fill="#ffffff">MLKBLK · ECOSYSTEM</text>
+
+    <!-- Top-right shipping callout pill -->
+    <rect x="946" y="52" width="394" height="34" rx="17" fill="rgba(251,188,4,0.14)" stroke="rgba(251,188,4,0.55)" stroke-width="1.2"/>
+    <circle class="gold-dot" cx="966" cy="69" r="4.5" fill="#fde68a"/>
+    <text x="982" y="74.5" font-size="12.5" font-weight="700" letter-spacing="1.1" fill="#fde68a">ACT-AI v3 · AURORA v1.4 · RAM v2</text>
+
+    <!-- Display Wordmark -->
+    <text x="92" y="176" font-size="96" font-weight="800" letter-spacing="-2.5" fill="url(#wordmark)">MLKBLK</text>
+
+    <!-- Subtitle -->
+    <text x="96" y="222" font-size="24.5" font-weight="500" fill="#c9d8f5">AI Systems Architect · Local-First Apps, Agent Infra &amp; Security ($0 · CPU-Only)</text>
+
+    <!-- Capability Pills -->
+    <rect x="96" y="258" width="174" height="42" rx="21" fill="url(#glass)" stroke="rgba(251,188,4,0.55)" stroke-width="1.2"/>
+    <circle cx="118" cy="279" r="5" fill="#fbbc04"/>
+    <text x="135" y="285" font-size="16" font-weight="600" fill="#fde68a">ACT-AI Desktop</text>
+
+    <rect x="284" y="258" width="178" height="42" rx="21" fill="url(#glass)" stroke="rgba(107,224,75,0.55)" stroke-width="1.2"/>
+    <circle cx="306" cy="279" r="5" fill="#6be04b"/>
+    <text x="323" y="285" font-size="16" font-weight="600" fill="#bbf7d0">Aurora Android</text>
+
+    <rect x="476" y="258" width="198" height="42" rx="21" fill="url(#glass)" stroke="url(#glassEdge)" stroke-width="1.2"/>
+    <circle cx="498" cy="279" r="5" fill="#4285f4"/>
+    <text x="515" y="285" font-size="16" font-weight="600" fill="#eaf1ff">Smart RAM · MCP</text>
+
+    <rect x="688" y="258" width="256" height="42" rx="21" fill="url(#glass)" stroke="url(#glassEdge)" stroke-width="1.2"/>
+    <circle cx="710" cy="279" r="5" fill="#34a853"/>
+    <text x="727" y="285" font-size="16" font-weight="600" fill="#eaf1ff">Hermes v0.23.6 · Security</text>
+
+    <!-- Footer signature -->
+    <text x="96" y="332" font-size="14" font-weight="600" letter-spacing="2.2" fill="#8fa8d8">MALIK BELKACEMI · MLKBLK-IT · MONTRÉAL</text>
+  </g>
+</svg>

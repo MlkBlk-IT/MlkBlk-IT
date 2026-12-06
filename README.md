@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v7.svg" width="100%" alt="MLKBLK — AI Systems Architect · Creator of ACT-AI & Aurora" />
+<img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v8.svg" width="100%" alt="MLKBLK — AI Systems Architect · ACT-AI, Aurora, Smart RAM Booster & Hermes" />
 
 <br/>
 
@@ -125,7 +125,7 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 ## Ecosystem Map
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/projects-map-v3.svg" width="100%" alt="MLKBLK-IT repository topology map v3" />
+  <img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/projects-map-v4.svg" width="100%" alt="MLKBLK-IT repository topology map v4" />
 </p>
 
 | Domain | Repositories |
@@ -190,6 +190,9 @@ Montréal, QC · French & English · Open to internships and junior roles in **A
 I enjoy talking with people — whether you're a recruiter, founder, or engineer, feel free to reach out by opening an issue or discussion on **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI/issues)** or **[Aurora](https://github.com/MlkBlk-IT/aurora-android/issues)**.
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=MlkBlk-IT&style=flat-square&color=4285f4&label=Profile+Views&labelColor=0b1f4d" alt="Profile views" /><br/>
-  <sub>Malik Belkacemi · MLKBLK-IT · 2026</sub>
+  <img src="https://komarev.com/ghpvc/?username=MlkBlk-IT&style=for-the-badge&color=4285f4&label=PROFILE+VIEWS&labelColor=0b1f4d" alt="Profile views" />
 </div>
+
+---
+
+<sub>Designed & orchestrated by **Malik Belkacemi ([MlkBlk-IT](https://github.com/MlkBlk-IT))** — IT student & hybrid AI systems/product builder in Montréal (CPU-only, `$0` budget, AI-assisted & runtime-verified).</sub>

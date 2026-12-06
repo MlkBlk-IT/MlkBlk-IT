@@ -9,9 +9,9 @@
     </style>
     <clipPath id="c"><rect width="1400" height="280" rx="30"/></clipPath>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#070b14"/>
-      <stop offset=".6" stop-color="#0b172e"/>
-      <stop offset="1" stop-color="#11264a"/>
+      <stop offset="0" stop-color="#0b1f4d"/>
+      <stop offset=".55" stop-color="#0f2a63"/>
+      <stop offset="1" stop-color="#143a82"/>
     </linearGradient>
     <linearGradient id="rgby" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#ff4a3d"/>
