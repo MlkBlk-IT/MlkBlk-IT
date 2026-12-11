@@ -1,145 +1,66 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v8.svg" width="100%" alt="MLKBLK — AI Systems Architect · ACT-AI, Aurora, Smart RAM Booster & Hermes" />
+<img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v8.svg" width="100%" alt="MLKBLK - AI systems and product builder" />
 
-<br/>
+# Malik Belkacemi
 
-**IT Student · Hybrid AI Systems & Product Builder · Montréal, Canada**<br/>
-Bridge between people, product vision, and AI engineering. Orchestrating local-first apps, agent infrastructure & security on one 32 GB CPU-only laptop (`$0` budget).
+**AI systems & product builder · IT student (EMICA) · Montréal, QC**<br/>
+**Bâtisseur de systèmes IA & produit · Étudiant en informatique · Montréal (QC)**
+
+Open to internships and junior roles · Ouvert aux stages et aux postes juniors
 
 <p>
-  <img src="https://img.shields.io/github/followers/MlkBlk-IT?style=for-the-badge&logo=github&label=Followers&labelColor=0b1f4d&color=4285f4" alt="Followers" />
-  <a href="https://github.com/MlkBlk-IT/ACT-AI/releases"><img src="https://img.shields.io/badge/ACT--AI-v3.0.0--preview-eab308?style=for-the-badge&logo=windows&logoColor=white&labelColor=0b1f4d" alt="ACT-AI Free Preview" /></a>
-  <a href="https://github.com/MlkBlk-IT/aurora-android"><img src="https://img.shields.io/badge/Aurora-v1.4.0--preview-6be04b?style=for-the-badge&logo=android&logoColor=white&labelColor=0b1f4d" alt="Aurora Android Preview" /></a>
-  <img src="https://img.shields.io/badge/Public_Repos-16-fbbc04?style=for-the-badge&logo=github&labelColor=0b1f4d" alt="16 public repos" />
-  <a href="https://github.com/MlkBlk-IT?tab=repositories"><img src="https://img.shields.io/badge/Open_to_Internships-34a853?style=for-the-badge&labelColor=0b1f4d" alt="Open to internships" /></a>
-  <img src="https://img.shields.io/badge/CPU_Only_%C2%B7_0_GPU-ea4335?style=for-the-badge&labelColor=0b1f4d" alt="CPU-only, 0 GPU" />
+  <a href="https://github.com/MlkBlk-IT/ACT-AI/releases"><img src="https://img.shields.io/badge/ACT--AI-v3.0.0--preview-eab308?style=for-the-badge&logo=windows&logoColor=white&labelColor=0b1f4d" alt="ACT-AI preview" /></a>
+  <a href="https://github.com/MlkBlk-IT/aurora-android"><img src="https://img.shields.io/badge/Aurora-v1.4.0--preview-6be04b?style=for-the-badge&logo=android&logoColor=white&labelColor=0b1f4d" alt="Aurora preview" /></a>
+  <img src="https://img.shields.io/badge/Open_to_Internships-34a853?style=for-the-badge&labelColor=0b1f4d" alt="Open to internships" />
 </p>
 
 </div>
 
 ---
 
-## Just Shipped — ACT-AI `v3.0.0` Free Preview (Windows x64)
+## In 30 seconds · En 30 secondes
 
-<p align="center">
-  <a href="https://github.com/MlkBlk-IT/ACT-AI">
-    <img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/act-ai-announcement.svg" width="100%" alt="ACT-AI v3.0.0 Free Preview — Click to download" />
-  </a>
-</p>
-
-Running local AI today means jumping between 15 news tabs, Hugging Face, Ollama, LM Studio, VRAM calculators, and unverified weight files. I built **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI)** to collapse all of that into a single local-first Windows desktop app — **zero ads, zero cloud account, zero API keys required.**
-
-- **5-Point Daily AI Brief & Global Wire:** `140+` primary sources across 6 continents, local SQLite FTS5 index, 27 languages (including Tamazight `ber` / `ber-Latn`, opt-in translation).
-- **Unified Model Hub & Real Hardware Fit:** `5,890+` open-weights + cloud APIs compared against your actual RAM/VRAM/MoE limits, with direct multi-runtime downloads (`LM Studio`, `Ollama`, `Jan`, `llama.cpp`, `vLLM`, `Unsloth`).
-- **Supply-Chain Security (`Grade A–F`):** Flags unsafe pickle files (`.bin`/`.pt`/`.ckpt`), inspects Jinja `chat_template` payloads, checks SHA-256 digests, and encrypts optional tokens via Windows DPAPI.
-- **Native Local MCP Server (`ACT-AI.exe --mcp`):** Plug Claude Code, Cursor, Antigravity, or Codex straight into your local verified AI index without burning web-search credits.
-
-> **Try it now:** The **[30-Day Evaluation Preview](https://github.com/MlkBlk-IT/ACT-AI/releases)** (time-limited trial, build expires `2027-01-01` UTC) is live on GitHub Releases — `SHA-256` verified, outbound domain manifest published, and network auditing (Wireshark/Procmon) explicitly permitted in `LICENSE`. Preview screenshots are front and center; Full Edition modules are in Roadmap. **[Download the preview](https://github.com/MlkBlk-IT/ACT-AI/releases)** and open an issue with your feedback.
-
----
-
-## Just Shipped — Aurora `v1.4.0` Preview (Native Android for Hermes Agent)
-
-<p align="center">
-  <a href="https://github.com/MlkBlk-IT/aurora-android">
-    <img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/aurora-announcement.svg" width="100%" alt="Aurora v1.4.0 Preview — Native Android client for Hermes Agent" />
-  </a>
-</p>
-
-**[Aurora](https://github.com/MlkBlk-IT/aurora-android)** is the first native Android client built from scratch for **Hermes Agent** (**Kotlin 2.1 + Jetpack Compose**, Android `12–16`, verified on Redmi Note 14 / API 36) — designed with an **iOS Premium Glass** interface (Light & Dark) and a **100% self-hosted, zero third-party** architecture.
-
-- **Native SSE Console & Inline Security Guards:** Real-time token streaming, rotation-safe `ChatViewModel` (`30 fps` UI throttling), live model + thinking pickers, context gauge, and inline `Allow once / Session / Deny` command approval cards.
-- **Built for Daily Mobile Workflows:** Pure-Kotlin Markdown renderer + copyable code blocks, on-device Android **Voice & TTS**, **Share-to-Aurora** (`ACTION_SEND` from any app), customizable **Prompt Shortcuts**, and an **Interactive Offline Demo Mode**.
-- **Security & Sovereignty:** Hardware Android Keystore (`EncryptedSharedPreferences`), deep-link confirmation guard, loopback-only cleartext, and self-hosted blind Go WebSocket relay (`AES-256-GCM` E2E, Phase 2).
-
-<p align="center">
-  <a href="https://github.com/MlkBlk-IT/aurora-android"><img src="https://raw.githubusercontent.com/MlkBlk-IT/aurora-android/main/screenshots/home-light.png" width="180" alt="Aurora Home Light" /></a>
-  &nbsp;
-  <a href="https://github.com/MlkBlk-IT/aurora-android"><img src="https://raw.githubusercontent.com/MlkBlk-IT/aurora-android/main/screenshots/home-dark.png" width="180" alt="Aurora Home Dark" /></a>
-  &nbsp;
-  <a href="https://github.com/MlkBlk-IT/aurora-android"><img src="https://raw.githubusercontent.com/MlkBlk-IT/aurora-android/main/screenshots/chat-markdown-dark.png" width="180" alt="Aurora Console Markdown" /></a>
-  &nbsp;
-  <a href="https://github.com/MlkBlk-IT/aurora-android"><img src="https://raw.githubusercontent.com/MlkBlk-IT/aurora-android/main/screenshots/tools-dark.png" width="180" alt="Aurora Tools" /></a>
-</p>
-
----
-
-## About
-
-I'm Malik Belkacemi, an IT student at EMICA in Montréal. I'm **completely transparent** about how I work: I don't pretend to be a traditional software developer who writes every line of code by hand. Instead, I bring a **hybrid profile built for where tech is going** — combining **systems thinking, product sense, clear human communication, and hands-on AI orchestration**.
-
-My strength is sitting at the bridge between **people, product, and technology**: listening, understanding what actually matters to users, designing how systems and security boundaries fit together, directing AI coding agents to execute, and refusing to ship anything until it's verified by real tests or runtime measurements. Everything on this profile was scoped, tested, and shipped on a single 32 GB Dell Latitude 5420 (`0 GPU`, `$0` budget).
-
-I love learning, I own what I don't know yet, and people trust me to get things done without ego. I'm looking for an internship or junior opportunity in **AI product & systems, technical orchestration, solutions architecture, infrastructure, or security** — inside a team where I can learn from experienced builders while helping turn ambitious ideas into shipped products.
-
-<details>
-<summary><b>Version française</b></summary>
-
-Je m'appelle Malik Belkacemi, étudiant en informatique à l'EMICA (Montréal). Je suis **totalement transparent** sur ma façon de travailler : je ne prétends pas être un développeur traditionnel qui sait tout coder à la main. J'apporte un **profil hybride tourné vers le futur** — à la croisée de la **vision système, du produit, de la communication humaine et de l'orchestration d'agents IA**.
-
-Ma force, c'est de faire le pont entre **les gens, le produit et la technique** : savoir parler aux humains, comprendre le vrai besoin, concevoir l'architecture et les limites de sécurité, piloter des agents IA pour exécuter vite, et vérifier chaque résultat par des tests réels avant de publier. Tout ici a été bâti et mesuré sur un seul laptop 32 Go sans GPU (`0 $` de budget).
-
-J'aime apprendre, je suis honnête sur ce que je maîtrise ou non, et on peut compter sur moi. Je cherche un stage ou un premier rôle en **produit & systèmes IA, orchestration technique, architecture solutions, infrastructure ou sécurité** dans une équipe où je peux grandir tout en livrant du concret.
-
-</details>
+- **EN:** I design and ship local-first AI tools and agent infrastructure. I direct AI coding agents and verify every result with tests or measurements. All of it runs on one CPU-only 32 GB laptop, with a `$0` budget.
+- **FR :** Je conçois et livre des outils d'IA locaux et de l'infrastructure pour agents. Je pilote des agents IA de code et je vérifie chaque résultat par des tests ou des mesures. Le tout sur un seul laptop 32 Go sans GPU, avec un budget de `0 $`.
+- **Start here · Commencer ici :** [ACT-AI](https://github.com/MlkBlk-IT/ACT-AI) (Windows app) · [Aurora](https://github.com/MlkBlk-IT/aurora-android) (Android app) · [KYRX](https://github.com/MlkBlk-IT/kyrx) (agent infrastructure)
+- **Read the code · Lire le code (open source) :** [KYRX](https://github.com/MlkBlk-IT/kyrx) · [IcyLoom](https://github.com/MlkBlk-IT/icy-loom) · [Osiris](https://github.com/MlkBlk-IT/osiris) · [IcyCache](https://github.com/MlkBlk-IT/icycache). ACT-AI and Aurora are proprietary previews, so their source is not public.
 
 ---
 
 ## Flagship Systems
 
-Every number below comes from measured test suites or runtime benchmarks in its respective repository.
+Every number comes from a test suite or benchmark in the repository linked in the first column.
 
-| System | Role | Measured Proof | Distribution |
+| System | What it is | Measured proof | Distribution |
 |---|---|---|---|
-| **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI)** | Local-first Windows desktop AI supply-chain auditor (`A–F`), native MCP server (`--mcp`), model hub & global AI wire | **140+** sources · **5,890+** open-weights · **17/17** tests · **~153 MB** engine (`250–400 MB` w/ WebView2) | Proprietary · [v3.0.0-preview](https://github.com/MlkBlk-IT/ACT-AI/releases) |
-| **[Aurora](https://github.com/MlkBlk-IT/aurora-android)** | Native Android command center for Hermes Agent (Kotlin + Compose, iOS Premium Glass Light/Dark, SSE, inline approvals, Markdown, Voice/TTS, self-hosted E2E) | **28** Kotlin modules · **12/12** unit tests · **0** `!!` · Verified on **Android 16** (Redmi Note 14) | Proprietary · [v1.4.0-preview](https://github.com/MlkBlk-IT/aurora-android) |
-| **[Smart RAM Booster](https://github.com/MlkBlk-IT/smart-ram-booster)** | Dependency-aware Windows 11 RAM optimizer (C# Win32 parent/child tree, I/O + TCP guard, `SeProfileSingleProcessPrivilege` Standby purge, mandatory preview, CSPRNG token, `0` file deletions) | **NTSTATUS `0x00000000`** · **98 ms** soft clean · **381 KB** offline UI · `tsc` / `gitleaks` 0 errors | Windows 11 · [v2.0.0](https://github.com/MlkBlk-IT/smart-ram-booster/commit/fe6ada8) |
-| **[KYRX](https://github.com/MlkBlk-IT/kyrx)** | Content-addressed coordination plane for LLM agent fleets (handles over prose, deterministic reducers, hash-chained audit, WASM sandbox) | **96.1%** token reduction · **0.62 ms** p95 · **205** tests · `mypy --strict` 0 errors | MIT · [v0.4.0](https://github.com/MlkBlk-IT/kyrx/releases/tag/v0.4.0) |
-| **[IcyLoom](https://github.com/MlkBlk-IT/icy-loom)** | Fail-closed MCP tool gateway (single SQLite file, roles, approvals, drift detection, FTS5 codegraph indexer, optional L2 semantic cache) | **222** tools · **16** servers · **251** tests passed | [PyPI](https://pypi.org/project/icyloom/) · [v2.4.0](https://github.com/MlkBlk-IT/icy-loom/releases) |
-| **[Osiris](https://github.com/MlkBlk-IT/osiris)** | Cache-aware context engine & state governor (reference pruning, loop credit, honest `unverified` integrity, task orchestrator, tech-debt ledger) | **+71.48%** net savings @ 20k · **146** tests · `ruff` 0 errors | MIT · [v0.2.0](https://github.com/MlkBlk-IT/osiris/releases) |
-| **[IcyCache](https://github.com/MlkBlk-IT/icycache)** | Universal LLM gateway with local prompt-normalized cache, 24-language anchor engine, streaming dedup, and zlib CCR recovery | **133** tests · **5→1** SSE dedup · **20,000 → 44 bytes** CCR roundtrip | MIT · [v0.7.0](https://github.com/MlkBlk-IT/icycache/releases/tag/v0.7.0) |
-| **[hermes-environment](https://github.com/MlkBlk-IT/hermes-environment)** | Live, empirically verified technical record of my daily CPU-only Hermes Agent (`v0.23.6`, `config.yaml` v56) runtime | **624** sessions · **851.7M** (+**1.06B** cache) · **63** fallbacks · **6/79** MCP active | CC-BY-4.0 / MIT |
-
-<p align="center">
-  <a href="https://github.com/MlkBlk-IT/ACT-AI/releases"><img src="https://img.shields.io/badge/ACT--AI-v3.0.0--preview-eab308?style=flat-square&labelColor=0b1f4d" alt="ACT-AI release" /></a>
-  <a href="https://github.com/MlkBlk-IT/ACT-AI/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/ACT-AI/total?style=flat-square&label=ACT-AI+DL&labelColor=0b1f4d&color=34a853" alt="ACT-AI downloads" /></a>
-  <a href="https://github.com/MlkBlk-IT/aurora-android"><img src="https://img.shields.io/badge/Aurora-v1.4.0--preview-6be04b?style=flat-square&labelColor=0b1f4d" alt="Aurora preview" /></a>
-  <a href="https://github.com/MlkBlk-IT/smart-ram-booster"><img src="https://img.shields.io/badge/Smart_RAM_Booster-v2.0.0-4285f4?style=flat-square&labelColor=0b1f4d" alt="Smart RAM Booster v2.0.0" /></a>
-  <a href="https://github.com/MlkBlk-IT/hermes-environment"><img src="https://img.shields.io/badge/Hermes-v0.23.6-17A398?style=flat-square&labelColor=0b1f4d" alt="Hermes v0.23.6" /></a>
-  <a href="https://github.com/MlkBlk-IT/kyrx/releases"><img src="https://img.shields.io/github/v/release/MlkBlk-IT/kyrx?style=flat-square&label=KYRX&labelColor=0b1f4d&color=4285f4" alt="KYRX release" /></a>
-  <a href="https://github.com/MlkBlk-IT/kyrx/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/kyrx/total?style=flat-square&label=DL&labelColor=0b1f4d&color=34a853" alt="KYRX downloads" /></a>
-  <a href="https://github.com/MlkBlk-IT/icy-loom/releases"><img src="https://img.shields.io/github/v/release/MlkBlk-IT/icy-loom?style=flat-square&label=IcyLoom&labelColor=0b1f4d&color=4285f4" alt="IcyLoom release" /></a>
-  <a href="https://github.com/MlkBlk-IT/icy-loom/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/icy-loom/total?style=flat-square&label=DL&labelColor=0b1f4d&color=34a853" alt="IcyLoom downloads" /></a>
-  <a href="https://github.com/MlkBlk-IT/osiris/releases"><img src="https://img.shields.io/github/v/release/MlkBlk-IT/osiris?style=flat-square&label=Osiris&labelColor=0b1f4d&color=4285f4" alt="Osiris release" /></a>
-  <a href="https://github.com/MlkBlk-IT/osiris/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/osiris/total?style=flat-square&label=DL&labelColor=0b1f4d&color=34a853" alt="Osiris downloads" /></a>
-  <a href="https://github.com/MlkBlk-IT/icycache/releases"><img src="https://img.shields.io/github/v/release/MlkBlk-IT/icycache?style=flat-square&label=IcyCache&labelColor=0b1f4d&color=4285f4" alt="IcyCache release" /></a>
-  <a href="https://github.com/MlkBlk-IT/icycache/releases/tag/v0.7.0"><img src="https://img.shields.io/badge/IcyCache_tests-133-34a853?style=flat-square&labelColor=0b1f4d" alt="IcyCache 133 tests" /></a>
-  <a href="https://github.com/MlkBlk-IT/icycache/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/icycache/total?style=flat-square&label=DL&labelColor=0b1f4d&color=34a853" alt="IcyCache downloads" /></a>
-  <a href="https://github.com/MlkBlk-IT/mcp-loom-mcp/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/mcp-loom-mcp/total?style=flat-square&label=Loom+DL&labelColor=0b1f4d&color=34a853" alt="mcp-loom-mcp downloads" /></a>
-  <a href="https://pypi.org/project/icyloom/"><img src="https://img.shields.io/pypi/v/icyloom?style=flat-square&logo=pypi&logoColor=white&label=PyPI&labelColor=0b1f4d&color=fbbc04" alt="icyloom on PyPI" /></a>
-  <a href="https://www.npmjs.com/package/icyloom"><img src="https://img.shields.io/npm/v/icyloom?style=flat-square&logo=npm&logoColor=white&label=npm&labelColor=0b1f4d&color=ea4335" alt="icyloom on npm" /></a>
-</p>
+| **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI)** | Windows desktop app: AI model hub, daily AI news brief, supply-chain audit (grade A-F), local MCP server | 140+ sources · 5,890+ models · 17/17 tests | Proprietary · [v3.0.0-preview](https://github.com/MlkBlk-IT/ACT-AI/releases) |
+| **[Aurora](https://github.com/MlkBlk-IT/aurora-android)** | Native Android client for Hermes Agent (Kotlin, Jetpack Compose) | 28 modules · 12/12 tests · verified on Android 16 | Proprietary · [v1.4.0-preview](https://github.com/MlkBlk-IT/aurora-android) |
+| **[KYRX](https://github.com/MlkBlk-IT/kyrx)** | Coordination plane for fleets of LLM agents (content-addressed handles, hash-chained audit, WASM sandbox) | 96.1% token reduction · 0.62 ms p95 · 205 tests | MIT · [v0.4.0](https://github.com/MlkBlk-IT/kyrx/releases/tag/v0.4.0) |
+| **[IcyLoom](https://github.com/MlkBlk-IT/icy-loom)** | Fail-closed MCP tool gateway (one SQLite file, roles, approvals, drift detection) | 222 tools · 16 servers · 251 tests | [PyPI](https://pypi.org/project/icyloom/) · [v2.4.0](https://github.com/MlkBlk-IT/icy-loom/releases) |
+| **[Osiris](https://github.com/MlkBlk-IT/osiris)** | Cache-aware context engine and state governor for agents | +71.48% net savings @ 20k · 146 tests | MIT · [v0.2.0](https://github.com/MlkBlk-IT/osiris/releases) |
+| **[IcyCache](https://github.com/MlkBlk-IT/icycache)** | Universal LLM gateway with local cache and a 24-language anchor engine | 133 tests · 5→1 streaming dedup | MIT · [v0.7.0](https://github.com/MlkBlk-IT/icycache/releases/tag/v0.7.0) |
+| **[Smart RAM Booster](https://github.com/MlkBlk-IT/smart-ram-booster)** | Windows 11 RAM optimizer (C# Win32, mandatory preview, 0 file deletions) | 98 ms soft clean · 381 KB offline UI | [v2.0.0](https://github.com/MlkBlk-IT/smart-ram-booster/commit/fe6ada8) |
+| **[hermes-environment](https://github.com/MlkBlk-IT/hermes-environment)** | Verified record of my daily CPU-only Hermes Agent runtime | 624 sessions · 6/79 MCP active | CC-BY-4.0 / MIT |
 
 ---
 
-## Ecosystem Map
+## About · À propos
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/projects-map-v4.svg" width="100%" alt="MLKBLK-IT repository topology map v4" />
-</p>
+**EN.** I'm an IT student at EMICA in Montréal. I work at the bridge between people, product and technology: I listen to what users actually need, design the architecture and the security boundaries, direct AI coding agents to build it, and refuse to ship until real tests or measurements confirm it works. I'm open about that workflow, and I own what I don't know yet. I'm looking for an internship or junior role in **AI product and systems, technical orchestration, solutions architecture, infrastructure or security**, in a team where I can learn from experienced builders while shipping real products.
 
-| Domain | Repositories |
-|---|---|
-| **Products & Native Apps** | **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI)** · **[aurora-android](https://github.com/MlkBlk-IT/aurora-android)** · **[smart-ram-booster](https://github.com/MlkBlk-IT/smart-ram-booster)** · [icycache](https://github.com/MlkBlk-IT/icycache) |
-| **MCP & Agent Infrastructure** | [kyrx](https://github.com/MlkBlk-IT/kyrx) · [icy-loom](https://github.com/MlkBlk-IT/icy-loom) · [osiris](https://github.com/MlkBlk-IT/osiris) · [mcp-loom-mcp](https://github.com/MlkBlk-IT/mcp-loom-mcp) · [Mcp-QadGraph](https://github.com/MlkBlk-IT/Mcp-QadGraph) |
-| **Security & AI Labs** | [Lab-SRV1](https://github.com/MlkBlk-IT/Lab-SRV1) · [Redmi-Note-10-HomeLab](https://github.com/MlkBlk-IT/Redmi-Note-10-HomeLab) · [LoFT](https://github.com/MlkBlk-IT/LoFT) · [OpenClaw](https://github.com/MlkBlk-IT/OpenClaw) |
-| **Runtime Documentation** | [hermes-environment](https://github.com/MlkBlk-IT/hermes-environment) |
+**FR.** Je suis étudiant en informatique à l'EMICA, à Montréal. Je travaille à la jonction entre les gens, le produit et la technique : j'écoute le besoin réel des utilisateurs, je conçois l'architecture et les limites de sécurité, je pilote des agents IA de code pour la réaliser, et je ne publie rien tant que des tests ou des mesures réels ne le confirment. Je suis transparent sur cette façon de travailler et j'assume ce que je ne maîtrise pas encore. Je cherche un stage ou un poste junior en **produit et systèmes IA, orchestration technique, architecture de solutions, infrastructure ou sécurité**, dans une équipe où je peux apprendre de bâtisseurs expérimentés tout en livrant du concret.
 
 ---
 
-## Recent Engineering Log
+## Latest work
 
+- **2026-12-06** · **[IcyCache v0.7.0](https://github.com/MlkBlk-IT/icycache/releases/tag/v0.7.0)**: source-audit release. One config source for the semantic cache, real latency used to rank upstreams, and in-flight streaming dedup (5 concurrent streams → 1 upstream call). 133 tests passing.
+- **2026-12-06** · **[Smart RAM Booster v2.0.0](https://github.com/MlkBlk-IT/smart-ram-booster)**: native C# engine rewrite with process-tree protection, mandatory preview and 0 file deletions.
+- **2026-12-02** · **[ACT-AI v3.0.0-preview](https://github.com/MlkBlk-IT/ACT-AI/releases)** and **[Aurora v1.4.0-preview](https://github.com/MlkBlk-IT/aurora-android)** published.
+
+<details>
+<summary><b>Full engineering log</b></summary>
 - **2026-12-06** · **[IcyCache](https://github.com/MlkBlk-IT/icycache)**: shipped [`v0.7.0`](https://github.com/MlkBlk-IT/icycache/releases/tag/v0.7.0) source-audit release — removed contradictory semantic config keys (`config/semantic_cache.json` single source of truth), unified HTTP gateway + MCP config via `resolve_semantic_cfg()`, wired real `perf_counter()` latency into `_HEALTH` so the router `latency: 0.30` weight actively ranks upstreams (`250 ms → 0.95`), added `events` 30-day retention / 500k cap / `VACUUM` / `POST /api/events-purge` and dropped `COUNT(*)` from `/api/live` SSE ticks, and wired in-flight streaming deduplication (`5` concurrent streams → `1` upstream call, `4× dedup-replay`) with permanent regression test `tests/test_dedup_stream.py` (`133` tests passing, `0` warnings). [`684a141`](https://github.com/MlkBlk-IT/icycache/commit/684a141)
 - **2026-12-06** · **[hermes-environment](https://github.com/MlkBlk-IT/hermes-environment) & Portfolio Sync**: upgraded live runtime record to **Hermes `v0.23.6`** (`config.yaml` v56 slimmed `-37%` to `3,226` lines, `0` warnings), switched default & delegation routing to OmniRoute `hermes-verified-free` (`131k` ctx, resolving 3 cron 24k-ctx failures), restored Qdrant `hermes_qwen3_memory` (`2560d` EUCLID), pruned active MCP to `6/79` (`+nous-portal`), added R0 ZERO-LIE protocol + `docs/10` & `Annex D` audit addenda (`624` sessions, `851.7M` non-cache + `1.064B` cache-read tokens) [`09f5e64`](https://github.com/MlkBlk-IT/hermes-environment/commit/09f5e64), and unified live `Page Views` + `Downloads` telemetry badges across all repositories.
 - **2026-12-06** · **[Smart RAM Booster](https://github.com/MlkBlk-IT/smart-ram-booster)**: shipped `v2.0.0` native C# engine rewrite — Win32 parent/child process-tree protection (`CreateToolhelp32Snapshot`, `GetForegroundWindow`, `GetProcessIoCounters`, `GetExtendedTcpTable`), verified `SeProfileSingleProcessPrivilege` Standby purge (`NTSTATUS 0x00000000` in `98 ms`), mandatory preview + `2.5 s` stabilization delta, CSPRNG session-token CSRF hardening (`401/403/405` verified), System Tray lifecycle, `0` file deletions, and `381 KB` offline single-file React UI (`tsc --noEmit` 0 errors, `gitleaks` 0 findings). [`fe6ada8`](https://github.com/MlkBlk-IT/smart-ram-booster/commit/fe6ada8)
@@ -165,6 +86,23 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 
 </details>
 
+</details>
+
+---
+
+## Ecosystem Map
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/projects-map-v4.svg" width="100%" alt="MLKBLK-IT repository topology map v4" />
+</p>
+
+| Domain | Repositories |
+|---|---|
+| **Products & Native Apps** | **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI)** · **[aurora-android](https://github.com/MlkBlk-IT/aurora-android)** · **[smart-ram-booster](https://github.com/MlkBlk-IT/smart-ram-booster)** · [icycache](https://github.com/MlkBlk-IT/icycache) |
+| **MCP & Agent Infrastructure** | [kyrx](https://github.com/MlkBlk-IT/kyrx) · [icy-loom](https://github.com/MlkBlk-IT/icy-loom) · [osiris](https://github.com/MlkBlk-IT/osiris) · [mcp-loom-mcp](https://github.com/MlkBlk-IT/mcp-loom-mcp) · [Mcp-QadGraph](https://github.com/MlkBlk-IT/Mcp-QadGraph) |
+| **Security & AI Labs** | [Lab-SRV1](https://github.com/MlkBlk-IT/Lab-SRV1) · [Redmi-Note-10-HomeLab](https://github.com/MlkBlk-IT/Redmi-Note-10-HomeLab) · [LoFT](https://github.com/MlkBlk-IT/LoFT) · [OpenClaw](https://github.com/MlkBlk-IT/OpenClaw) |
+| **Runtime Documentation** | [hermes-environment](https://github.com/MlkBlk-IT/hermes-environment) |
+
 ---
 
 ## Technical Stack
@@ -188,13 +126,7 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 
 ## Contact
 
-Montréal, QC · French & English · Open to internships and junior roles in **AI product & systems, technical orchestration, solutions architecture, infrastructure, or security**.  
-I enjoy talking with people — whether you're a recruiter, founder, or engineer, feel free to reach out by opening an issue or discussion on **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI/issues)** or **[Aurora](https://github.com/MlkBlk-IT/aurora-android/issues)**.
+Montréal, QC · French & English · Français et anglais.  
+The fastest way to reach me today is to open an issue or discussion on **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI/issues)** or **[Aurora](https://github.com/MlkBlk-IT/aurora-android/issues)**.
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=MlkBlk-IT&style=for-the-badge&color=4285f4&label=PROFILE+VIEWS&labelColor=0b1f4d" alt="Profile views" />
-</div>
-
----
-
-<sub>Designed & orchestrated by **Malik Belkacemi ([MlkBlk-IT](https://github.com/MlkBlk-IT))** — IT student & hybrid AI systems/product builder in Montréal (CPU-only, `$0` budget, AI-assisted & runtime-verified).</sub>
+<sub>Designed & orchestrated by **Malik Belkacemi ([MlkBlk-IT](https://github.com/MlkBlk-IT))**. AI-assisted and runtime-verified.</sub>
