@@ -11,8 +11,8 @@ Bridge between people, product vision, and AI engineering. Orchestrating local-f
   <img src="https://img.shields.io/github/followers/MlkBlk-IT?style=for-the-badge&logo=github&label=Followers&labelColor=0b1f4d&color=4285f4" alt="Followers" />
   <a href="https://github.com/MlkBlk-IT/ACT-AI/releases"><img src="https://img.shields.io/badge/ACT--AI-v3.0.0--preview-eab308?style=for-the-badge&logo=windows&logoColor=white&labelColor=0b1f4d" alt="ACT-AI Free Preview" /></a>
   <a href="https://github.com/MlkBlk-IT/aurora-android"><img src="https://img.shields.io/badge/Aurora-v1.4.0--preview-6be04b?style=for-the-badge&logo=android&logoColor=white&labelColor=0b1f4d" alt="Aurora Android Preview" /></a>
-  <a href="#coming-soon--unified-ai-agent-environment"><img src="https://img.shields.io/badge/Unified_MCP_Env-Coming_Soon-38bdf8?style=for-the-badge&labelColor=0b1f4d" alt="Unified MCP Environment Coming Soon" /></a>
-  <img src="https://img.shields.io/badge/Public_Repos-16-fbbc04?style=for-the-badge&logo=github&labelColor=0b1f4d" alt="16 public repos" />
+  <a href="https://github.com/MlkBlk-IT/unified-agent-env"><img src="https://img.shields.io/badge/Unified_Agent_Env-Blueprint_Live-38bdf8?style=for-the-badge&labelColor=0b1f4d" alt="Unified Agent Environment Blueprint Live" /></a>
+  <img src="https://img.shields.io/badge/Public_Repos-17-fbbc04?style=for-the-badge&logo=github&labelColor=0b1f4d" alt="17 public repos" />
   <a href="https://github.com/MlkBlk-IT?tab=repositories"><img src="https://img.shields.io/badge/Open_to_Internships-34a853?style=for-the-badge&labelColor=0b1f4d" alt="Open to internships" /></a>
   <img src="https://img.shields.io/badge/CPU_Only_%C2%B7_0_GPU-ea4335?style=for-the-badge&labelColor=0b1f4d" alt="CPU-only, 0 GPU" />
 </p>
@@ -24,7 +24,9 @@ Bridge between people, product vision, and AI engineering. Orchestrating local-f
 ## Coming Soon — Unified AI Agent Environment
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/unified-mcp-announcement.svg" width="100%" alt="Coming Soon — Unified AI Agent Environment: Smart MCP Router, Unified Memory, and Consolidated MCP Ecosystem" />
+  <a href="https://github.com/MlkBlk-IT/unified-agent-env">
+    <img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/unified-mcp-announcement.svg" width="100%" alt="Coming Soon — Unified AI Agent Environment: Smart MCP Router, Unified Memory, and Consolidated MCP Ecosystem" />
+  </a>
 </p>
 
 Running real workflows across multiple AI clients (`Claude`, `Codex`, `Hermes`, `Antigravity`, `OpenCode`) exposes two structural bottlenecks: **tool-schema bloat** (loading dozens of MCP servers burns tens of thousands of tokens and gigabytes of RAM) and **context amnesia** (every agent starts blind to what another agent just decided, edited, or locked).
@@ -65,7 +67,7 @@ Instead of keeping fragmented standalone servers, I am reworking and consolidati
 | **[mcp-loom-mcp](https://github.com/MlkBlk-IT/mcp-loom-mcp)** | Portable SQLite + FTS5 local context storage patterns |
 | **[Mcp-QadGraph](https://github.com/MlkBlk-IT/Mcp-QadGraph)** | Local vector-memory observability and inspection dashboard |
 
-> **Pre-Release Notice:** Smart MCP Router, Unified Memory, and the unified MCP consolidation are currently in active local development and daily dogfooding on my 32 GB CPU-only setup (`$0` budget). Follow this profile for the upcoming public release, verified benchmarks, and migration notes.
+> **Pre-Release Blueprint Live:** Explore the full architecture, audited issues & unified solutions across all 8 MCP repos, design theory, 4-phase roadmap, and triangulated `/deep-research` paper dossier in **[MlkBlk-IT/unified-agent-env](https://github.com/MlkBlk-IT/unified-agent-env)**. Follow this profile for the upcoming v1.0 release and benchmarks.
 
 ---
 
