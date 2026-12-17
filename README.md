@@ -11,12 +11,61 @@ Bridge between people, product vision, and AI engineering. Orchestrating local-f
   <img src="https://img.shields.io/github/followers/MlkBlk-IT?style=for-the-badge&logo=github&label=Followers&labelColor=0b1f4d&color=4285f4" alt="Followers" />
   <a href="https://github.com/MlkBlk-IT/ACT-AI/releases"><img src="https://img.shields.io/badge/ACT--AI-v3.0.0--preview-eab308?style=for-the-badge&logo=windows&logoColor=white&labelColor=0b1f4d" alt="ACT-AI Free Preview" /></a>
   <a href="https://github.com/MlkBlk-IT/aurora-android"><img src="https://img.shields.io/badge/Aurora-v1.4.0--preview-6be04b?style=for-the-badge&logo=android&logoColor=white&labelColor=0b1f4d" alt="Aurora Android Preview" /></a>
+  <a href="#coming-soon--unified-ai-agent-environment"><img src="https://img.shields.io/badge/Unified_MCP_Env-Coming_Soon-38bdf8?style=for-the-badge&labelColor=0b1f4d" alt="Unified MCP Environment Coming Soon" /></a>
   <img src="https://img.shields.io/badge/Public_Repos-16-fbbc04?style=for-the-badge&logo=github&labelColor=0b1f4d" alt="16 public repos" />
   <a href="https://github.com/MlkBlk-IT?tab=repositories"><img src="https://img.shields.io/badge/Open_to_Internships-34a853?style=for-the-badge&labelColor=0b1f4d" alt="Open to internships" /></a>
   <img src="https://img.shields.io/badge/CPU_Only_%C2%B7_0_GPU-ea4335?style=for-the-badge&labelColor=0b1f4d" alt="CPU-only, 0 GPU" />
 </p>
 
 </div>
+
+---
+
+## Coming Soon — Unified AI Agent Environment
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/unified-mcp-announcement.svg" width="100%" alt="Coming Soon — Unified AI Agent Environment: Smart MCP Router, Unified Memory, and Consolidated MCP Ecosystem" />
+</p>
+
+Running real workflows across multiple AI clients (`Claude`, `Codex`, `Hermes`, `Antigravity`, `OpenCode`) exposes two structural bottlenecks: **tool-schema bloat** (loading dozens of MCP servers burns tens of thousands of tokens and gigabytes of RAM) and **context amnesia** (every agent starts blind to what another agent just decided, edited, or locked).
+
+I am actively building two new foundational pillars — and reworking my earlier standalone MCP projects around them into **one complete, local-first AI Agent Environment** (public release coming soon).
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>1. Smart MCP Router</h3>
+      <p><b>Principle:</b> Collapse <i>N</i> static MCP servers into <b>one gateway with 4 frozen tools</b> (<code>mcp_discover</code>, <code>mcp_read</code>, <code>mcp_exec</code>, <code>mcp_status</code>) and a fixed ~2 KB <code>tools/list</code> that never mutates when servers change.</p>
+      <ul>
+        <li><b>Work Underway:</b> Lazy-start on first call, idle auto-shutdown, per-child &amp; host <b>RAM kill-switch</b>, circuit breaker, read/exec split (<code>auto</code> routing never auto-executes writes), env allowlists, tool-description hash pinning against tool poisoning, L1 result cache with paginated truncation, live dashboard, and zero third-party runtime dependencies.</li>
+        <li><b>How It Helps AI:</b> Eliminates upfront schema token bloat, preserves provider prompt-cache prefixes across turns, caps RAM on CPU-only hardware, and enforces a deterministic safety boundary.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>2. Unified Memory</h3>
+      <p><b>Principle:</b> Give every AI client one shared, inspectable memory &amp; coordination bus over MCP (<code>memory_recall</code>, <code>memory_remember</code>, <code>memory_handoff</code>, <code>memory_lock</code>, <code>memory_forget</code>) — zero GPU and zero external embedding server required.</p>
+      <ul>
+        <li><b>Work Underway:</b> Hybrid retrieval combining <b>SQLite FTS5</b> (exact keyword recall), <b>Qdrant + local CPU ONNX embeddings</b> (multilingual semantic search with automatic idle unload to keep RAM low), warm <b>Markdown state sync</b> (<code>ACTIVE_STATE.md</code>), deduplicated writes, structured cross-agent handoffs, TTL project locks, and a live local dashboard.</li>
+        <li><b>How It Helps AI:</b> Ends context amnesia and repetitive re-prompting — one agent hands off verified decisions, bugfixes, files, and active locks so the next agent picks up seamlessly with minimal tokens.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### Reworking & Unifying Previous MCP Projects into One Complete Ecosystem
+
+Instead of keeping fragmented standalone servers, I am reworking and consolidating the proven building blocks from my earlier MCP repositories together with **Smart MCP Router** and **Unified Memory** into **one cohesive, full-stack local AI agent environment**:
+
+| Legacy MCP Project | Capability Consolidated into the Unified Environment |
+|---|---|
+| **[IcyLoom](https://github.com/MlkBlk-IT/icy-loom)** | Fail-closed tool governance, roles, approvals, and drift/injection defense |
+| **[Osiris](https://github.com/MlkBlk-IT/osiris)** | Cache-aware context governor, reference pruning, and loop guard |
+| **[IcyCache](https://github.com/MlkBlk-IT/icycache)** | Prompt normalization, multilingual anchors, and local cache recovery |
+| **[KYRX](https://github.com/MlkBlk-IT/kyrx)** | Content-addressed handles and deterministic multi-agent fleet coordination |
+| **[mcp-loom-mcp](https://github.com/MlkBlk-IT/mcp-loom-mcp)** | Portable SQLite + FTS5 local context storage patterns |
+| **[Mcp-QadGraph](https://github.com/MlkBlk-IT/Mcp-QadGraph)** | Local vector-memory observability and inspection dashboard |
+
+> **Pre-Release Notice:** Smart MCP Router, Unified Memory, and the unified MCP consolidation are currently in active local development and daily dogfooding on my 32 GB CPU-only setup (`$0` budget). Follow this profile for the upcoming public release, verified benchmarks, and migration notes.
 
 ---
 
@@ -131,7 +180,7 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 | Domain | Repositories |
 |---|---|
 | **Products & Native Apps** | **[ACT-AI](https://github.com/MlkBlk-IT/ACT-AI)** · **[aurora-android](https://github.com/MlkBlk-IT/aurora-android)** · **[smart-ram-booster](https://github.com/MlkBlk-IT/smart-ram-booster)** · [icycache](https://github.com/MlkBlk-IT/icycache) |
-| **MCP & Agent Infrastructure** | [kyrx](https://github.com/MlkBlk-IT/kyrx) · [icy-loom](https://github.com/MlkBlk-IT/icy-loom) · [osiris](https://github.com/MlkBlk-IT/osiris) · [mcp-loom-mcp](https://github.com/MlkBlk-IT/mcp-loom-mcp) · [Mcp-QadGraph](https://github.com/MlkBlk-IT/Mcp-QadGraph) |
+| **MCP & Agent Infrastructure** | [kyrx](https://github.com/MlkBlk-IT/kyrx) · [icy-loom](https://github.com/MlkBlk-IT/icy-loom) · [osiris](https://github.com/MlkBlk-IT/osiris) · [mcp-loom-mcp](https://github.com/MlkBlk-IT/mcp-loom-mcp) · [Mcp-QadGraph](https://github.com/MlkBlk-IT/Mcp-QadGraph) *(being reworked & unified with Smart MCP Router + Unified Memory — coming soon)* |
 | **Security & AI Labs** | [Lab-SRV1](https://github.com/MlkBlk-IT/Lab-SRV1) · [Redmi-Note-10-HomeLab](https://github.com/MlkBlk-IT/Redmi-Note-10-HomeLab) · [LoFT](https://github.com/MlkBlk-IT/LoFT) · [OpenClaw](https://github.com/MlkBlk-IT/OpenClaw) |
 | **Runtime Documentation** | [hermes-environment](https://github.com/MlkBlk-IT/hermes-environment) |
 
@@ -139,6 +188,7 @@ Every number below comes from measured test suites or runtime benchmarks in its 
 
 ## Recent Engineering Log
 
+- **2026-12-17** · **Upcoming Announcement — Unified AI Agent Environment**: shared roadmap for **Smart MCP Router** (4 frozen tools, lazy-start, RAM kill-switch, read/exec split, hash pinning, zero deps) + **Unified Memory** (shared multi-agent MCP bus: SQLite FTS5 + Qdrant local CPU ONNX with idle unload + `ACTIVE_STATE.md` sync, handoffs & TTL locks), alongside the upcoming consolidation of [IcyLoom](https://github.com/MlkBlk-IT/icy-loom), [Osiris](https://github.com/MlkBlk-IT/osiris), [IcyCache](https://github.com/MlkBlk-IT/icycache), [KYRX](https://github.com/MlkBlk-IT/kyrx), [mcp-loom-mcp](https://github.com/MlkBlk-IT/mcp-loom-mcp), and [Mcp-QadGraph](https://github.com/MlkBlk-IT/Mcp-QadGraph) into one unified local-first environment.
 - **2026-12-06** · **[hermes-environment](https://github.com/MlkBlk-IT/hermes-environment) & Portfolio Sync**: upgraded live runtime record to **Hermes `v0.23.6`** (`config.yaml` v56 slimmed `-37%` to `3,226` lines, `0` warnings), switched default & delegation routing to OmniRoute `hermes-verified-free` (`131k` ctx, resolving 3 cron 24k-ctx failures), restored Qdrant `hermes_qwen3_memory` (`2560d` EUCLID), pruned active MCP to `6/79` (`+nous-portal`), added R0 ZERO-LIE protocol + `docs/10` & `Annex D` audit addenda (`624` sessions, `851.7M` non-cache + `1.064B` cache-read tokens) [`09f5e64`](https://github.com/MlkBlk-IT/hermes-environment/commit/09f5e64), and unified live `Page Views` + `Downloads` telemetry badges across all repositories.
 - **2026-12-06** · **[Smart RAM Booster](https://github.com/MlkBlk-IT/smart-ram-booster)**: shipped `v2.0.0` native C# engine rewrite — Win32 parent/child process-tree protection (`CreateToolhelp32Snapshot`, `GetForegroundWindow`, `GetProcessIoCounters`, `GetExtendedTcpTable`), verified `SeProfileSingleProcessPrivilege` Standby purge (`NTSTATUS 0x00000000` in `98 ms`), mandatory preview + `2.5 s` stabilization delta, CSPRNG session-token CSRF hardening (`401/403/405` verified), System Tray lifecycle, `0` file deletions, and `381 KB` offline single-file React UI (`tsc --noEmit` 0 errors, `gitleaks` 0 findings). [`fe6ada8`](https://github.com/MlkBlk-IT/smart-ram-booster/commit/fe6ada8)
 - **2026-12-02** · **[Aurora](https://github.com/MlkBlk-IT/aurora-android)**: shipped `v1.4.0-preview` public showcase — native Android client for Hermes Agent (`28` Kotlin + Jetpack Compose modules, `12/12` unit tests, `0` unsafe `!!`, iOS Premium Glass Light/Dark, `ChatViewModel`, rich Markdown, on-device Voice/TTS, inline approvals, Share-to-Aurora, Interactive Demo Mode; verified on physical Redmi Note 14 / Android 16).
